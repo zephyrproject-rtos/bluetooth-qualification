@@ -1,0 +1,4538 @@
+Bluetooth monitor ver 5.72
+= Note: Linux version 7.0.0-31-generic (x86_64)                        0.133066
+= Note: Bluetooth subsystem version 2.22                               0.133068
+= New Index: 00:00:00:00:00:00 (Primary,UART,hci2)              [hci2] 0.133068
+= New Index: 00:00:00:00:00:00 (Primary,UART,hci1)              [hci1] 0.133069
+= New Index: 48:5F:99:8E:E0:64 (Primary,USB,hci0)               [hci0] 0.133069
+= Open Index: 00:00:00:00:00:00                                 [hci1] 0.256658
+= Index Info: 00:00:00:00:00:00 (Nordic Semiconductor ASA)      [hci1] 0.256681
+@ USER Open: main (privileged) version 2.22            {0x0001} [hci1] 0.256690
+< HCI Command: Reset (0x03|0x0003) plen 0                    #1 [hci1] 0.258667
+> HCI Event: Command Complete (0x0e) plen 4                  #2 [hci1] 0.259181
+      Reset (0x03|0x0003) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Read Local Supported... (0x04|0x0003) plen 0  #3 [hci1] 0.276166
+> HCI Event: Command Complete (0x0e) plen 12                 #4 [hci1] 0.276646
+      Read Local Supported Features (0x04|0x0003) ncmd 1
+        Status: Success (0x00)
+        Features: 0x00 0x00 0x00 0x00 0x60 0x00 0x00 0x00
+          BR/EDR Not Supported
+          LE Supported (Controller)
+< HCI Command: Read Local Version In.. (0x04|0x0001) plen 0  #5 [hci1] 0.296012
+> HCI Event: Command Complete (0x0e) plen 12                 #6 [hci1] 0.296483
+      Read Local Version Information (0x04|0x0001) ncmd 1
+        Status: Success (0x00)
+        HCI version: Reserved (0x11) - Revision 12345 (0x3039)
+        LMP version: Reserved (0x11) - Subversion 12345 (0x3039)
+        Manufacturer: Nordic Semiconductor ASA (89)
+< HCI Command: Read Local Supported... (0x04|0x0002) plen 0  #7 [hci1] 0.316109
+> HCI Event: Command Complete (0x0e) plen 68                 #8 [hci1] 0.317157
+      Read Local Supported Commands (0x04|0x0002) ncmd 1
+        Status: Success (0x00)
+        Commands: 115 entries
+          Disconnect (Octet 0 - Bit 5)
+          Read Remote Version Information (Octet 2 - Bit 7)
+          Set Event Mask (Octet 5 - Bit 6)
+          Reset (Octet 5 - Bit 7)
+          Read Connection Accept Timeout (Octet 7 - Bit 2)
+          Write Connection Accept Timeout (Octet 7 - Bit 3)
+          Read Transmit Power Level (Octet 10 - Bit 2)
+          Set Controller To Host Flow Control (Octet 10 - Bit 5)
+          Host Buffer Size (Octet 10 - Bit 6)
+          Host Number of Completed Packets (Octet 10 - Bit 7)
+          Read Local Version Information (Octet 14 - Bit 3)
+          Read Local Supported Features (Octet 14 - Bit 5)
+          Read BD ADDR (Octet 15 - Bit 1)
+          Read RSSI (Octet 15 - Bit 5)
+          Set Event Mask Page 2 (Octet 22 - Bit 2)
+          LE Set Event Mask (Octet 25 - Bit 0)
+          LE Read Buffer Size (Octet 25 - Bit 1)
+          LE Read Local Supported Features (Octet 25 - Bit 2)
+          LE Set Random Address (Octet 25 - Bit 4)
+          LE Set Advertising Parameters (Octet 25 - Bit 5)
+          LE Read Advertising Channel TX Power (Octet 25 - Bit 6)
+          LE Set Advertising Data (Octet 25 - Bit 7)
+          LE Set Scan Response Data (Octet 26 - Bit 0)
+          LE Set Advertise Enable (Octet 26 - Bit 1)
+          LE Set Scan Parameters (Octet 26 - Bit 2)
+          LE Set Scan Enable (Octet 26 - Bit 3)
+          LE Create Connection (Octet 26 - Bit 4)
+          LE Create Connection Cancel (Octet 26 - Bit 5)
+          LE Read Accept List Size (Octet 26 - Bit 6)
+          LE Clear Accept List (Octet 26 - Bit 7)
+          LE Add Device To Accept List (Octet 27 - Bit 0)
+          LE Remove Device From Accept List (Octet 27 - Bit 1)
+          LE Connection Update (Octet 27 - Bit 2)
+          LE Set Host Channel Classification (Octet 27 - Bit 3)
+          LE Read Channel Map (Octet 27 - Bit 4)
+          LE Read Remote Used Features (Octet 27 - Bit 5)
+          LE Encrypt (Octet 27 - Bit 6)
+          LE Rand (Octet 27 - Bit 7)
+          LE Start Encryption (Octet 28 - Bit 0)
+          LE Long Term Key Request Reply (Octet 28 - Bit 1)
+          LE Long Term Key Request Neg Reply (Octet 28 - Bit 2)
+          LE Read Supported States (Octet 28 - Bit 3)
+          Read Authenticated Payload Timeout (Octet 32 - Bit 4)
+          Write Authenticated Payload Timeout (Octet 32 - Bit 5)
+          LE Set Data Length (Octet 33 - Bit 6)
+          LE Read Suggested Default Data Length (Octet 33 - Bit 7)
+          LE Write Suggested Default Data Length (Octet 34 - Bit 0)
+          LE Add Device To Resolving List (Octet 34 - Bit 3)
+          LE Remove Device From Resolving List (Octet 34 - Bit 4)
+          LE Clear Resolving List (Octet 34 - Bit 5)
+          LE Read Resolving List Size (Octet 34 - Bit 6)
+          LE Set Address Resolution Enable (Octet 35 - Bit 1)
+          LE Set Resolvable Private Address Timeout (Octet 35 - Bit 2)
+          LE Read Maximum Data Length (Octet 35 - Bit 3)
+          LE Read PHY (Octet 35 - Bit 4)
+          LE Set Default PHY (Octet 35 - Bit 5)
+          LE Set PHY (Octet 35 - Bit 6)
+          LE Set Advertising Set Random Address (Octet 36 - Bit 1)
+          LE Set Extended Advertising Parameters (Octet 36 - Bit 2)
+          LE Set Extended Advertising Data (Octet 36 - Bit 3)
+          LE Set Extended Scan Response Data (Octet 36 - Bit 4)
+          LE Set Extended Advertising Enable (Octet 36 - Bit 5)
+          LE Read Maximum Advertising Data Length (Octet 36 - Bit 6)
+          LE Read Number of Supported Advertising Sets (Octet 36 - Bit 7)
+          LE Remove Advertising Set (Octet 37 - Bit 0)
+          LE Clear Advertising Sets (Octet 37 - Bit 1)
+          LE Set Periodic Advertising Parameters (Octet 37 - Bit 2)
+          LE Set Periodic Advertising Data (Octet 37 - Bit 3)
+          LE Set Periodic Advertising Enable (Octet 37 - Bit 4)
+          LE Set Extended Scan Parameters (Octet 37 - Bit 5)
+          LE Set Extended Scan Enable (Octet 37 - Bit 6)
+          LE Extended Create Connection (Octet 37 - Bit 7)
+          LE Periodic Advertising Create Sync (Octet 38 - Bit 0)
+          LE Periodic Advertising Create Sync Cancel (Octet 38 - Bit 1)
+          LE Periodic Advertising Terminate Sync (Octet 38 - Bit 2)
+          LE Add Device To Periodic Advertiser List (Octet 38 - Bit 3)
+          LE Remove Device From Periodic Advertiser List (Octet 38 - Bit 4)
+          LE Clear Periodic Advertiser List (Octet 38 - Bit 5)
+          LE Read Periodic Advertiser List Size (Octet 38 - Bit 6)
+          LE Read Transmit Power (Octet 38 - Bit 7)
+          LE Read RF Path Compensation (Octet 39 - Bit 0)
+          LE Write RF Path Compensation (Octet 39 - Bit 1)
+          LE Set Privacy Mode (Octet 39 - Bit 2)
+          LE Periodic Advertising Receive Enable (Octet 40 - Bit 5)
+          LE Periodic Advertising Sync Transfer (Octet 40 - Bit 6)
+          LE Periodic Advertising Set Info Transfer (Octet 40 - Bit 7)
+          LE Periodic Advertising Sync Transfer Parameters (Octet 41 - Bit 0)
+          LE Set Default Periodic Advertisng Sync Transfer Parameters (Octet 41 - Bit 1)
+          LE Read Buffer v2 (Octet 41 - Bit 5)
+          LE Read ISO TX Sync (Octet 41 - Bit 6)
+          LE Set Connected Isochronous Group Parameters (Octet 41 - Bit 7)
+          LE Set Connected Isochronous Group Parameters Test (Octet 42 - Bit 0)
+          LE Create Connected Isochronous Stream (Octet 42 - Bit 1)
+          LE Remove Connected Isochronous Group (Octet 42 - Bit 2)
+          LE Accept Connected Isochronous Stream Request (Octet 42 - Bit 3)
+          LE Reject Connected Isochronous Stream Request (Octet 42 - Bit 4)
+          LE Create Broadcast Isochronous Group (Octet 42 - Bit 5)
+          LE Create Broadcast Isochronous Group Test (Octet 42 - Bit 6)
+          LE Terminate Broadcast Isochronous Group (Octet 42 - Bit 7)
+          LE Broadcast Isochronous Group Create Sync (Octet 43 - Bit 0)
+          LE Broadcast Isochronous Group Terminate Sync (Octet 43 - Bit 1)
+          LE Request Peer SCA (Octet 43 - Bit 2)
+          LE Setup Isochronous Data Path (Octet 43 - Bit 3)
+          LE Remove Isochronous Data Path (Octet 43 - Bit 4)
+          LE Isochronous Transmit Test (Octet 43 - Bit 5)
+          LE Isochronous Receive Test (Octet 43 - Bit 6)
+          LE Isochronous Read Test Counters (Octet 43 - Bit 7)
+          LE Isochronous Read Test Counters (Octet 44 - Bit 0)
+          LE Set Host Feature (Octet 44 - Bit 1)
+          Octet 44 - Bit 2 
+          Octet 45 - Bit 6 
+          Octet 46 - Bit 0 
+          Octet 46 - Bit 1 
+          Octet 46 - Bit 2 
+          Octet 47 - Bit 4 
+< HCI Command: Host Buffer Size (0x03|0x0033) plen 7         #9 [hci1] 0.336177
+        ACL MTU: 255  ACL max packet: 16
+        SCO MTU: 0    SCO max packet: 0
+> HCI Event: Command Complete (0x0e) plen 4                 #10 [hci1] 0.336704
+      Host Buffer Size (0x03|0x0033) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Set Controller To Ho.. (0x03|0x0031) plen 1  #11 [hci1] 0.356121
+        Flow control: ACL Data Packets (0x01)
+> HCI Event: Command Complete (0x0e) plen 4                 #12 [hci1] 0.356536
+      Set Controller To Host Flow Control (0x03|0x0031) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Read Local Suppor.. (0x08|0x0003) plen 0  #13 [hci1] 0.376055
+> HCI Event: Command Complete (0x0e) plen 12                #14 [hci1] 0.376568
+      LE Read Local Supported Features (0x08|0x0003) ncmd 1
+        Status: Success (0x00)
+        Features: 0xfd 0x79 0x00 0xf7 0x30 0x01 0x00 0x00
+          LE Encryption
+          Extended Reject Indication
+          Peripheral-initiated Features Exchange
+          LE Ping
+          LE Data Packet Length Extension
+          LL Privacy
+          Extended Scanner Filter Policies
+          LE 2M PHY
+          LE Coded PHY
+          LE Extended Advertising
+          LE Periodic Advertising
+          Channel Selection Algorithm #2
+          Periodic Advertising Sync Transfer - Sender
+          Periodic Advertising Sync Transfer - Recipient
+          Sleep Clock Accuracy Updates
+          Connected Isochronous Stream - Central
+          Connected Isochronous Stream - Peripheral
+          Isochronous Broadcaster
+          Synchronized Receiver
+          Periodic Advertising ADI support
+          Connection Subrating
+          Unknown features (0x0000010000000000)
+< HCI Command: LE Set Host Feature (0x08|0x0074) plen 2     #15 [hci1] 0.396159
+        Bit Number: 32
+          Connected Isochronous Stream (Host Support)
+        Bit Value: 1
+> HCI Event: Command Complete (0x0e) plen 4                 #16 [hci1] 0.396747
+      LE Set Host Feature (0x08|0x0074) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Read Buffer v2 (0x08|0x0060) plen 0       #17 [hci1] 0.416248
+> HCI Event: Command Complete (0x0e) plen 10                #18 [hci1] 0.416777
+      LE Read Buffer v2 (0x08|0x0060) ncmd 1
+        Status: Success (0x00)
+        ACL MTU: 27
+        ACL max packet: 3
+        ISO MTU: 318
+        ISO max packet: 3
+< HCI Command: LE Read Maximum Adve.. (0x08|0x003a) plen 0  #19 [hci1] 0.436370
+> HCI Event: Command Complete (0x0e) plen 6                 #20 [hci1] 0.436813
+      LE Read Maximum Advertising Data Length (0x08|0x003a) ncmd 1
+        Status: Success (0x00)
+        Max length: 1650
+< HCI Command: LE Read Supported St.. (0x08|0x001c) plen 0  #21 [hci1] 0.456362
+> HCI Event: Command Complete (0x0e) plen 12                #22 [hci1] 0.456902
+      LE Read Supported States (0x08|0x001c) ncmd 1
+        Status: Success (0x00)
+        States: 0x000003ff3e0306ff
+          Non-connectable Advertising State
+          Scannable Advertising State
+          Connectable Advertising State
+          High Duty Cycle Directed Advertising State
+          Passive Scanning State
+          Active Scanning State
+          Initiating State
+            and Connection State (Central Role)
+          Connection State (Peripheral Role)
+          Scannable Advertising State
+            and Passive Scanning State
+          Connectable Advertising State
+            and Passive Scanning State
+          Non-connectable Advertising State
+            and Initiating State
+          Scannable Advertising State
+            and Initiating State
+          Active Scanning State
+            and Connection State (Central Role)
+          Passive Scanning State
+            and Connection State (Peripheral Role)
+          Active Scanning State
+            and Connection State (Peripheral Role)
+          Initiating State
+            and Connection State (Central Role)
+            and Central Role & Central Role
+          Low Duty Cycle Directed Advertising State
+          Connectable Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          Connectable Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          Connectable Advertising State
+            and Connection State (Peripheral Role)
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Connection State (Peripheral Role)
+            and Peripheral Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Connection State (Peripheral Role)
+            and Peripheral Role & Peripheral Role
+          Initiating State
+            and Connection State (Peripheral Role)
+            and Central Role & Peripheral Role
+< HCI Command: LE Read Maximum Data.. (0x08|0x002f) plen 0  #23 [hci1] 0.476466
+> HCI Event: Command Complete (0x0e) plen 12                #24 [hci1] 0.477032
+      LE Read Maximum Data Length (0x08|0x002f) ncmd 1
+        Status: Success (0x00)
+        Max TX octets: 251
+        Max TX time: 2704
+        Max RX octets: 251
+        Max RX time: 2704
+< HCI Command: LE Write Suggested D.. (0x08|0x0024) plen 4  #25 [hci1] 0.496495
+        TX octets: 251
+        TX time: 2704
+> HCI Event: Command Complete (0x0e) plen 4                 #26 [hci1] 0.496998
+      LE Write Suggested Default Data Length (0x08|0x0024) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Read Resolving Li.. (0x08|0x002a) plen 0  #27 [hci1] 0.516440
+> HCI Event: Command Complete (0x0e) plen 5                 #28 [hci1] 0.517010
+      LE Read Resolving List Size (0x08|0x002a) ncmd 1
+        Status: Success (0x00)
+        Size: 8
+< HCI Command: LE Set Host Feature (0x08|0x0074) plen 2     #29 [hci1] 0.536530
+        Bit Number: 38
+          Connection Subrating (Host Support)
+        Bit Value: 1
+> HCI Event: Command Complete (0x0e) plen 4                 #30 [hci1] 0.537038
+      LE Set Host Feature (0x08|0x0074) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Set Event Mask (0x08|0x0001) plen 8       #31 [hci1] 0.556294
+        Mask: 0x000002063f87fa5e
+          LE Advertising Report
+          LE Connection Update Complete
+          LE Read Remote Used Features Complete
+          LE Long Term Key Request
+          LE Data Length Change
+          LE Enhanced Connection Complete
+          LE PHY Update Complete
+          LE Extended Advertising Report
+          LE Periodic Advertising Sync Established
+          LE Periodic Advertising Report
+          LE Periodic Advertising Sync Lost
+          LE Extended Scan Timeout
+          LE Extended Advertising Set Terminated
+          LE Scan Request Received
+          LE Periodic Advertising Sync Transfer Rvc
+          LE CIS Established
+          LE CIS Request
+          LE Create BIG Complete
+          LE Terminate BIG Complete
+          LE BIG Sync Estabilished Complete
+          LE BIG Sync Lost
+          LE BIG Info Advertising Report
+          LE Subrate Change
+          Unknown mask (0x0000020000000000)
+> HCI Event: Command Complete (0x0e) plen 4                 #32 [hci1] 0.556911
+      LE Set Event Mask (0x08|0x0001) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Set Event Mask (0x03|0x0001) plen 8          #33 [hci1] 0.576233
+        Mask: 0x2000800002008890
+          Disconnection Complete
+          Encryption Change
+          Read Remote Version Information Complete
+          Hardware Error
+          Data Buffer Overflow
+          Encryption Key Refresh Complete
+          LE Meta
+> HCI Event: Command Complete (0x0e) plen 4                 #34 [hci1] 0.576745
+      Set Event Mask (0x03|0x0001) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Read BD ADDR (0x04|0x0009) plen 0            #35 [hci1] 0.596387
+> HCI Event: Command Complete (0x0e) plen 10                #36 [hci1] 0.596981
+      Read BD ADDR (0x04|0x0009) ncmd 1
+        Status: Success (0x00)
+        Address: 00:00:00:00:00:00 (OUI 00-00-00)
+< HCI Command: LE Set Random Address (0x08|0x0005) plen 6   #37 [hci1] 0.616560
+        Address: E0:F5:D1:6C:4F:B2 (Static)
+> HCI Event: Command Complete (0x0e) plen 4                 #38 [hci1] 0.617196
+      LE Set Random Address (0x08|0x0005) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Extended Create... (0x08|0x0043) plen 26  #39 [hci1] 3.816675
+        Filter policy: Accept list is not used (0x00)
+        Own address type: Random (0x01)
+        Peer address type: Public (0x00)
+        Peer address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Initiating PHYs: 0x01
+        Entry 0: LE 1M
+          Scan interval: 60.000 msec (0x0060)
+          Scan window: 60.000 msec (0x0060)
+          Min connection interval: 50.00 msec (0x0028)
+          Max connection interval: 70.00 msec (0x0038)
+          Connection latency: 0 (0x0000)
+          Supervision timeout: 4000 msec (0x0190)
+          Min connection length: 0.000 msec (0x0000)
+          Max connection length: 0.000 msec (0x0000)
+> HCI Event: Command Status (0x0f) plen 4                   #40 [hci1] 3.817658
+      LE Extended Create Connection (0x08|0x0043) ncmd 1
+        Status: Success (0x00)
+> HCI Event: LE Meta Event (0x3e) plen 31                   #41 [hci1] 3.868317
+      LE Enhanced Connection Complete (0x0a)
+        Status: Success (0x00)
+        Handle: 2610
+        Role: Central (0x00)
+        Peer address type: Public (0x00)
+        Peer address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Local resolvable private address: 00:00:00:00:00:00 (Non-Resolvable)
+        Peer resolvable private address: 00:00:00:00:00:00 (Non-Resolvable)
+        Connection interval: 70.00 msec (0x0038)
+        Connection latency: 0 (0x0000)
+        Supervision timeout: 4000 msec (0x0190)
+        Central clock accuracy: 0x00
+< HCI Command: LE Read Remote Used... (0x08|0x0016) plen 2  #42 [hci1] 3.876364
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7                #43 [hci1] 3.876373
+      ATT: Exchange MTU Request (0x02) len 2
+        Client RX MTU: 251
+> HCI Event: Command Status (0x0f) plen 4                   #44 [hci1] 3.876846
+      LE Read Remote Used Features (0x08|0x0016) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Set PHY (0x08|0x0032) plen 7              #45 [hci1] 3.896198
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        All PHYs preference: 0x00
+        TX PHYs preference: 0x02
+          LE 2M
+        RX PHYs preference: 0x02
+          LE 2M
+        PHY options preference: Reserved (0x0000)
+> HCI Event: Command Status (0x0f) plen 4                   #46 [hci1] 3.896698
+      LE Set PHY (0x08|0x0032) ncmd 1
+        Status: Success (0x00)
+> HCI Event: Number of Completed Packets (0x13) plen 5      #47 [hci1] 3.940616
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #43: len 7 (0 Kb/s)
+        Latency: 64 msec (64-64 msec ~64 msec)
+> HCI Event: LE Meta Event (0x3e) plen 12                   #48 [hci1] 4.080778
+      LE Read Remote Used Features (0x04)
+        Status: Success (0x00)
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Features: 0x2d 0x49 0x00 0xf7 0x67 0xd9 0x00 0x80
+          LE Encryption
+          Extended Reject Indication
+          Peripheral-initiated Features Exchange
+          LE Data Packet Length Extension
+          LE 2M PHY
+          LE Coded PHY
+          Channel Selection Algorithm #2
+          Periodic Advertising Sync Transfer - Sender
+          Periodic Advertising Sync Transfer - Recipient
+          Sleep Clock Accuracy Updates
+          Connected Isochronous Stream - Central
+          Connected Isochronous Stream - Peripheral
+          Isochronous Broadcaster
+          Synchronized Receiver
+          Connected Isochronous Stream (Host Support)
+          LE Power Control Request
+          LE Power Control Request
+          Connection Subrating
+          Connection Subrating (Host Support)
+          Unknown features (0x8000d90000000000)
+> HCI Event: LE Meta Event (0x3e) plen 6                    #49 [hci1] 4.710166
+      LE PHY Update Complete (0x0c)
+        Status: Success (0x00)
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        TX PHY: LE 2M (0x02)
+        RX PHY: LE 2M (0x02)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 6                #50 [hci1] 4.920519
+      SMP: Security Request (0x0b) len 1
+        Authentication requirement: Bonding, No MITM, SC, No Keypresses (0x09)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 7                #51 [hci1] 4.920977
+      ATT: Exchange MTU Response (0x03) len 2
+        Server RX MTU: 64
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #52 [hci1] 4.936335
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11               #53 [hci1] 4.936357
+      SMP: Pairing Request (0x01) len 6
+        IO capability: NoInputNoOutput (0x03)
+        OOB data: Authentication data not present (0x00)
+        Authentication requirement: Bonding, No MITM, SC, No Keypresses (0x09)
+        Max encryption key size: 16
+        Initiator key distribution: EncKey (0x01)
+        Responder key distribution: EncKey IdKey (0x03)
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #54 [hci1] 4.936484
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5      #55 [hci1] 4.990531
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #53: len 11 (1 Kb/s)
+        Latency: 54 msec (54-64 msec ~59 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 11               #56 [hci1] 5.060619
+      SMP: Pairing Response (0x02) len 6
+        IO capability: KeyboardDisplay (0x04)
+        OOB data: Authentication data not present (0x00)
+        Authentication requirement: Bonding, No MITM, SC, No Keypresses (0x09)
+        Max encryption key size: 16
+        Initiator key distribution: EncKey (0x01)
+        Responder key distribution: EncKey IdKey (0x03)
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #57 [hci1] 5.076318
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 27               #58 [hci1] 5.076356
+< ACL Data TX: Handle 2610 flags 0x01 dlen 27               #59 [hci1] 5.076359
+< ACL Data TX: Handle 2610 flags 0x01 dlen 15               #60 [hci1] 5.076373
+      SMP: Pairing Public Key (0x0c) len 64
+        X: ce1ca65648247207fa47dbf97a328b8b8b0b766a25c07d6a92ad74165725aa07
+        Y: dbbc81abd6c968dbd90a6a5f53a5fdf37cc7436a93ff91498956c38f09cdda36
+> HCI Event: Number of Completed Packets (0x13) plen 5      #61 [hci1] 5.130545
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #58: len 27 (4 Kb/s)
+        Latency: 54 msec (54-64 msec ~56 msec)
+> HCI Event: Number of Completed Packets (0x13) plen 5      #62 [hci1] 5.131094
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #59: len 27 (4 Kb/s)
+        Latency: 54 msec (54-64 msec ~55 msec)
+> HCI Event: Number of Completed Packets (0x13) plen 5      #63 [hci1] 5.131557
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #60: len 15 (2 Kb/s)
+        Latency: 55 msec (54-64 msec ~55 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27               #64 [hci1] 5.200727
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27               #65 [hci1] 5.201201
+> ACL Data RX: Handle 2610 flags 0x01 dlen 15               #66 [hci1] 5.201631
+      SMP: Pairing Public Key (0x0c) len 64
+        X: 1ff2b8f936de33d6554d959e6ca3448cf85edb16866ab03395ab6b59ed5378fb
+        Y: c7a191877b46c251b02aaa0be64808f0a2b5c81bbde7e94a5a82ffe8c507c7d2
+> ACL Data RX: Handle 2610 flags 0x02 dlen 21               #67 [hci1] 5.202191
+      SMP: Pairing Confirm (0x03) len 16
+        Confim value: 23e52ea2dfdd8f2461374716b32372c1
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #68 [hci1] 5.216392
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #69 [hci1] 5.216455
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #70 [hci1] 5.216527
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #71 [hci1] 5.216663
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 21               #72 [hci1] 5.216702
+      SMP: Pairing Random (0x04) len 16
+        Random value: 55d2e943603743cad4f72904fe5d454a
+> HCI Event: Number of Completed Packets (0x13) plen 5      #73 [hci1] 5.270583
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #72: len 21 (3 Kb/s)
+        Latency: 53 msec (53-64 msec ~54 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 21               #74 [hci1] 5.340758
+      SMP: Pairing Random (0x04) len 16
+        Random value: 5298135d50f85a750000000000000000
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #75 [hci1] 5.357023
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 21               #76 [hci1] 5.357105
+      SMP: Pairing DHKey Check (0x0d) len 16
+        E: ba0184e8e71021f3c56d4060ada31adf
+> HCI Event: Number of Completed Packets (0x13) plen 5      #77 [hci1] 5.410590
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #76: len 21 (3 Kb/s)
+        Latency: 53 msec (53-64 msec ~54 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 21               #78 [hci1] 5.620748
+      SMP: Pairing DHKey Check (0x0d) len 16
+        E: 5fffbe459edb0dc203dcdb0bc48b75e1
+< HCI Command: LE Start Encryption (0x08|0x0019) plen 28    #79 [hci1] 5.636487
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Random number: 0x0000000000000000
+        Encrypted diversifier: 0x0000
+        Long term key: cfb932dcfcc90fb9736f2a67042fdf12
+> HCI Event: Command Status (0x0f) plen 4                   #80 [hci1] 5.637432
+      LE Start Encryption (0x08|0x0019) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #81 [hci1] 5.656162
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> HCI Event: Encryption Change (0x08) plen 4                #82 [hci1] 6.110439
+        Status: Success (0x00)
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Encryption: Enabled with AES-CCM (0x01)
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11               #83 [hci1] 6.146346
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5      #84 [hci1] 6.180618
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #83: len 11 (2 Kb/s)
+        Latency: 34 msec (34-64 msec ~44 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 21               #85 [hci1] 6.181007
+      SMP: Identity Information (0x08) len 16
+        Identity resolving key: d0e331a36c266d258153de2ca57ddcf9
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #86 [hci1] 6.196434
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12               #87 [hci1] 6.320811
+      SMP: Identity Address Information (0x09) len 7
+        Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+< HCI Command: LE Add Device To Re.. (0x08|0x0027) plen 39  #88 [hci1] 6.336753
+        Address type: Public (0x00)
+        Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Peer identity resolving key: d0e331a36c266d258153de2ca57ddcf9
+        Local identity resolving key: 00000000000000000000000000000000
+> HCI Event: Command Complete (0x0e) plen 4                 #89 [hci1] 6.337816
+      LE Add Device To Resolving List (0x08|0x0027) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Set Privacy Mode (0x08|0x004e) plen 8     #90 [hci1] 6.356425
+        Peer Identity address type: Public (0x00)
+        Peer Identity address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Privacy Mode: Use Device Privacy (0x01)
+> HCI Event: Command Complete (0x0e) plen 4                 #91 [hci1] 6.357151
+      LE Set Privacy Mode (0x08|0x004e) ncmd 1
+        Status: Success (0x00)
+< HCI Command: LE Set Address Resol.. (0x08|0x002d) plen 1  #92 [hci1] 6.376256
+        Address resolution: Enabled (0x01)
+> HCI Event: Command Complete (0x0e) plen 4                 #93 [hci1] 6.376712
+      LE Set Address Resolution Enable (0x08|0x002d) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #94 [hci1] 6.396152
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27               #95 [hci1] 6.600708
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27               #96 [hci1] 6.601386
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8                #97 [hci1] 6.601590
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #98 [hci1] 6.616444
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Compl.. (0x03|0x0035) plen 5  #99 [hci1] 6.616544
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #100 [hci1] 6.616549
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #101 [hci1] 6.616668
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #102 [hci1] 6.670529
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #101: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~49 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #103 [hci1] 6.740770
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #104 [hci1] 6.741208
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #105 [hci1] 6.741578
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #106 [hci1] 6.756447
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #107 [hci1] 6.756526
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #108 [hci1] 6.756538
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #109 [hci1] 6.756560
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #110 [hci1] 6.810541
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #109: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~51 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #111 [hci1] 6.880745
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #112 [hci1] 6.881247
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #113 [hci1] 6.881576
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #114 [hci1] 6.896815
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #115 [hci1] 6.897034
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #116 [hci1] 6.897088
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #117 [hci1] 6.897262
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x00d2-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5     #118 [hci1] 6.950473
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #117: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~52 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #119 [hci1] 7.020761
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #120 [hci1] 7.021261
+> ACL Data RX: Handle 2610 flags 0x01 dlen 12              #121 [hci1] 7.021673
+      ATT: Find Information Response (0x05) len 61
+        Format: UUID-16 (0x01)
+        Handle: 0x00d2
+        UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d3
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00d4
+        UUID: Characteristic (0x2803)
+        Handle: 0x00d5
+        UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00d6
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00dd
+        UUID: Characteristic (0x2803)
+        Handle: 0x00de
+        UUID: Available Audio Contexts (0x2bcd)
+        Handle: 0x00df
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00e0
+        UUID: Characteristic (0x2803)
+        Handle: 0x00e1
+        UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x00e2
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0120
+        UUID: Primary Service (0x2800)
+        Handle: 0x0121
+        UUID: Characteristic (0x2803)
+        Handle: 0x0122
+        UUID: Sink ASE (0x2bc4)
+        Handle: 0x0123
+        UUID: Client Characteristic Configuration (0x2902)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #122 [hci1] 7.036407
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #123 [hci1] 7.036485
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #124 [hci1] 7.036510
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7               #125 [hci1] 7.036532
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x00d2
+> HCI Event: Number of Completed Packets (0x13) plen 5     #126 [hci1] 7.090438
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #125: len 7 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #127 [hci1] 7.160744
+> ACL Data RX: Handle 2610 flags 0x01 dlen 6               #128 [hci1] 7.160978
+      ATT: Read Response (0x0b) len 28
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #129 [hci1] 7.176474
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #130 [hci1] 7.177043
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #131 [hci1] 7.177101
+      ATT: Write Request (0x12) len 4
+        Handle: 0x00d3
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5     #132 [hci1] 7.230532
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #131: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5               #133 [hci1] 7.300628
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #134 [hci1] 7.316578
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #135 [hci1] 7.316678
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #136 [hci1] 7.370477
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #135: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #137 [hci1] 7.440791
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #138 [hci1] 7.441237
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #139 [hci1] 7.441499
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #140 [hci1] 7.456455
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #141 [hci1] 7.456484
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #142 [hci1] 7.456494
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #143 [hci1] 7.456539
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #144 [hci1] 7.510437
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #143: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #145 [hci1] 7.580813
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #146 [hci1] 7.581224
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #147 [hci1] 7.581531
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #148 [hci1] 7.596637
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #149 [hci1] 7.596737
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #150 [hci1] 7.596768
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #151 [hci1] 7.596935
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #152 [hci1] 7.650458
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #151: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #153 [hci1] 7.720767
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #154 [hci1] 7.721288
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #155 [hci1] 7.721589
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #156 [hci1] 7.736442
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #157 [hci1] 7.736519
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #158 [hci1] 7.736552
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #159 [hci1] 7.736661
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x00de-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #160 [hci1] 7.790497
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #159: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #161 [hci1] 7.860796
+> ACL Data RX: Handle 2610 flags 0x01 dlen 14              #162 [hci1] 7.861298
+      ATT: Read By Type Response (0x09) len 36
+        Attribute data length: 7
+        Attribute data list: 5 entries
+        Handle: 0x00e0
+        Value: 12e100ce2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00e1
+            Value UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x0121
+        Value: 122201c42b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0122
+            Value UUID: Sink ASE (0x2bc4)
+        Handle: 0x012d
+        Value: 1c2e01c62b
+            Properties: 0x1c
+              Write Without Response (0x04)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x012e
+            Value UUID: ASE Control Point (0x2bc6)
+        Handle: 0x0161
+        Value: 126201c82b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0162
+            Value UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0164
+        Value: 0c6501c72b
+            Properties: 0x0c
+              Write Without Response (0x04)
+              Write (0x08)
+            Value Handle: 0x0165
+            Value UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #163 [hci1] 7.876628
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #164 [hci1] 7.876685
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #165 [hci1] 7.876937
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x00e1-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5     #166 [hci1] 7.930462
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #165: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #167 [hci1] 8.000865
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #168 [hci1] 8.001252
+> ACL Data RX: Handle 2610 flags 0x01 dlen 12              #169 [hci1] 8.001647
+      ATT: Find Information Response (0x05) len 61
+        Format: UUID-16 (0x01)
+        Handle: 0x00e1
+        UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x00e2
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0120
+        UUID: Primary Service (0x2800)
+        Handle: 0x0121
+        UUID: Characteristic (0x2803)
+        Handle: 0x0122
+        UUID: Sink ASE (0x2bc4)
+        Handle: 0x0123
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x012d
+        UUID: Characteristic (0x2803)
+        Handle: 0x012e
+        UUID: ASE Control Point (0x2bc6)
+        Handle: 0x012f
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0160
+        UUID: Primary Service (0x2800)
+        Handle: 0x0161
+        UUID: Characteristic (0x2803)
+        Handle: 0x0162
+        UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0163
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0164
+        UUID: Characteristic (0x2803)
+        Handle: 0x0165
+        UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #170 [hci1] 8.016745
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #171 [hci1] 8.016878
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #172 [hci1] 8.016981
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7               #173 [hci1] 8.017089
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x00e1
+> HCI Event: Number of Completed Packets (0x13) plen 5     #174 [hci1] 8.070420
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #173: len 7 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9               #175 [hci1] 8.140511
+      ATT: Read Response (0x0b) len 4
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #176 [hci1] 8.156559
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #177 [hci1] 8.156666
+      ATT: Write Request (0x12) len 4
+        Handle: 0x00e2
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5     #178 [hci1] 8.210432
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #177: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5               #179 [hci1] 8.280435
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #180 [hci1] 8.296295
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #181 [hci1] 8.296366
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #182 [hci1] 8.350376
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #181: len 11 (1 Kb/s)
+        Latency: 54 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #183 [hci1] 8.420730
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #184 [hci1] 8.421177
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #185 [hci1] 8.421515
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #186 [hci1] 8.436367
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #187 [hci1] 8.436438
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #188 [hci1] 8.436457
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #189 [hci1] 8.436476
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #190 [hci1] 8.490484
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #189: len 11 (1 Kb/s)
+        Latency: 54 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #191 [hci1] 8.560742
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #192 [hci1] 8.561236
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #193 [hci1] 8.561476
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #194 [hci1] 8.576409
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #195 [hci1] 8.576507
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #196 [hci1] 8.576531
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #197 [hci1] 8.576573
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #198 [hci1] 8.630453
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #197: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #199 [hci1] 8.700651
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #200 [hci1] 8.701224
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #201 [hci1] 8.701479
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #202 [hci1] 8.716526
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #203 [hci1] 8.716645
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #204 [hci1] 8.716661
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #205 [hci1] 8.716758
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x00d5-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5     #206 [hci1] 8.770446
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #205: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #207 [hci1] 8.840743
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #208 [hci1] 8.841340
+> ACL Data RX: Handle 2610 flags 0x01 dlen 12              #209 [hci1] 8.841504
+      ATT: Find Information Response (0x05) len 61
+        Format: UUID-16 (0x01)
+        Handle: 0x00d5
+        UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00d6
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00dd
+        UUID: Characteristic (0x2803)
+        Handle: 0x00de
+        UUID: Available Audio Contexts (0x2bcd)
+        Handle: 0x00df
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00e0
+        UUID: Characteristic (0x2803)
+        Handle: 0x00e1
+        UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x00e2
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0120
+        UUID: Primary Service (0x2800)
+        Handle: 0x0121
+        UUID: Characteristic (0x2803)
+        Handle: 0x0122
+        UUID: Sink ASE (0x2bc4)
+        Handle: 0x0123
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x012d
+        UUID: Characteristic (0x2803)
+        Handle: 0x012e
+        UUID: ASE Control Point (0x2bc6)
+        Handle: 0x012f
+        UUID: Client Characteristic Configuration (0x2902)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #210 [hci1] 8.856489
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #211 [hci1] 8.856507
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #212 [hci1] 8.856581
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7               #213 [hci1] 8.856593
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x00d5
+> HCI Event: Number of Completed Packets (0x13) plen 5     #214 [hci1] 8.910448
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #213: len 7 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9               #215 [hci1] 8.980451
+      ATT: Read Response (0x0b) len 4
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #216 [hci1] 8.996457
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #217 [hci1] 8.996512
+      ATT: Write Request (0x12) len 4
+        Handle: 0x00d6
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5     #218 [hci1] 9.050466
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #217: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5               #219 [hci1] 9.120364
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #220 [hci1] 9.136599
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #221 [hci1] 9.136723
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #222 [hci1] 9.190521
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #221: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #223 [hci1] 9.260710
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #224 [hci1] 9.261157
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #225 [hci1] 9.261484
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #226 [hci1] 9.276465
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #227 [hci1] 9.276528
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #228 [hci1] 9.276549
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #229 [hci1] 9.276654
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #230 [hci1] 9.330422
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #229: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #231 [hci1] 9.400817
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #232 [hci1] 9.401279
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #233 [hci1] 9.401505
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #234 [hci1] 9.416480
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #235 [hci1] 9.416491
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #236 [hci1] 9.416492
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #237 [hci1] 9.416555
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5     #238 [hci1] 9.470523
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #237: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #239 [hci1] 9.540798
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #240 [hci1] 9.541140
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8               #241 [hci1] 9.541470
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #242 [hci1] 9.556451
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #243 [hci1] 9.556532
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #244 [hci1] 9.556558
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #245 [hci1] 9.556639
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x00de-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5     #246 [hci1] 9.610346
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #245: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27              #247 [hci1] 9.680890
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27              #248 [hci1] 9.681267
+> ACL Data RX: Handle 2610 flags 0x01 dlen 12              #249 [hci1] 9.681608
+      ATT: Find Information Response (0x05) len 61
+        Format: UUID-16 (0x01)
+        Handle: 0x00de
+        UUID: Available Audio Contexts (0x2bcd)
+        Handle: 0x00df
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x00e0
+        UUID: Characteristic (0x2803)
+        Handle: 0x00e1
+        UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x00e2
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0120
+        UUID: Primary Service (0x2800)
+        Handle: 0x0121
+        UUID: Characteristic (0x2803)
+        Handle: 0x0122
+        UUID: Sink ASE (0x2bc4)
+        Handle: 0x0123
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x012d
+        UUID: Characteristic (0x2803)
+        Handle: 0x012e
+        UUID: ASE Control Point (0x2bc6)
+        Handle: 0x012f
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0160
+        UUID: Primary Service (0x2800)
+        Handle: 0x0161
+        UUID: Characteristic (0x2803)
+        Handle: 0x0162
+        UUID: Broadcast Receive State (0x2bc8)
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #250 [hci1] 9.696673
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #251 [hci1] 9.696867
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #252 [hci1] 9.696916
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7               #253 [hci1] 9.697085
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x00de
+> HCI Event: Number of Completed Packets (0x13) plen 5     #254 [hci1] 9.750373
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #253: len 7 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9               #255 [hci1] 9.820417
+      ATT: Read Response (0x0b) len 4
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #256 [hci1] 9.836405
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9               #257 [hci1] 9.836435
+      ATT: Write Request (0x12) len 4
+        Handle: 0x00df
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5     #258 [hci1] 9.890441
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #257: len 9 (1 Kb/s)
+        Latency: 54 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5               #259 [hci1] 9.960433
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Comp.. (0x03|0x0035) plen 5  #260 [hci1] 9.976446
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11              #261 [hci1] 9.976508
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #262 [hci1] 10.030327
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #261: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #263 [hci1] 10.100748
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #264 [hci1] 10.101191
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #265 [hci1] 10.101463
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #266 [hci1] 10.116462
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #267 [hci1] 10.116546
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #268 [hci1] 10.116571
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #269 [hci1] 10.116673
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #270 [hci1] 10.170421
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #269: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #271 [hci1] 10.240708
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #272 [hci1] 10.241117
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #273 [hci1] 10.241513
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #274 [hci1] 10.256449
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #275 [hci1] 10.256630
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #276 [hci1] 10.256638
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #277 [hci1] 10.256735
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #278 [hci1] 10.310511
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #277: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #279 [hci1] 10.380755
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #280 [hci1] 10.381146
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #281 [hci1] 10.381409
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #282 [hci1] 10.396542
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #283 [hci1] 10.396556
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #284 [hci1] 10.396603
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #285 [hci1] 10.396710
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x00de-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #286 [hci1] 10.450367
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #285: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #287 [hci1] 10.520770
+> ACL Data RX: Handle 2610 flags 0x01 dlen 14             #288 [hci1] 10.521013
+      ATT: Read By Type Response (0x09) len 36
+        Attribute data length: 7
+        Attribute data list: 5 entries
+        Handle: 0x00e0
+        Value: 12e100ce2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00e1
+            Value UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x0121
+        Value: 122201c42b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0122
+            Value UUID: Sink ASE (0x2bc4)
+        Handle: 0x012d
+        Value: 1c2e01c62b
+            Properties: 0x1c
+              Write Without Response (0x04)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x012e
+            Value UUID: ASE Control Point (0x2bc6)
+        Handle: 0x0161
+        Value: 126201c82b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0162
+            Value UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0164
+        Value: 0c6501c72b
+            Properties: 0x0c
+              Write Without Response (0x04)
+              Write (0x08)
+            Value Handle: 0x0165
+            Value UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #289 [hci1] 10.536371
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #290 [hci1] 10.536378
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 7              #291 [hci1] 10.536407
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x0122
+> HCI Event: Number of Completed Packets (0x13) plen 5    #292 [hci1] 10.590332
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #291: len 7 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 7              #293 [hci1] 10.660436
+      ATT: Read Response (0x0b) len 2
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #294 [hci1] 10.676536
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9              #295 [hci1] 10.676637
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x0122-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5    #296 [hci1] 10.730384
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #295: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #297 [hci1] 10.800767
+> ACL Data RX: Handle 2610 flags 0x01 dlen 23             #298 [hci1] 10.801187
+      ATT: Find Information Response (0x05) len 45
+        Format: UUID-16 (0x01)
+        Handle: 0x0122
+        UUID: Sink ASE (0x2bc4)
+        Handle: 0x0123
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x012d
+        UUID: Characteristic (0x2803)
+        Handle: 0x012e
+        UUID: ASE Control Point (0x2bc6)
+        Handle: 0x012f
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0160
+        UUID: Primary Service (0x2800)
+        Handle: 0x0161
+        UUID: Characteristic (0x2803)
+        Handle: 0x0162
+        UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0163
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0164
+        UUID: Characteristic (0x2803)
+        Handle: 0x0165
+        UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #299 [hci1] 10.816528
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #300 [hci1] 10.816542
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #301 [hci1] 10.816639
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0122-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #302 [hci1] 10.870386
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #301: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #303 [hci1] 10.940725
+      ATT: Read By Type Response (0x09) len 22
+        Attribute data length: 7
+        Attribute data list: 3 entries
+        Handle: 0x012d
+        Value: 1c2e01c62b
+            Properties: 0x1c
+              Write Without Response (0x04)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x012e
+            Value UUID: ASE Control Point (0x2bc6)
+        Handle: 0x0161
+        Value: 126201c82b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0162
+            Value UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0164
+        Value: 0c6501c72b
+            Properties: 0x0c
+              Write Without Response (0x04)
+              Write (0x08)
+            Value Handle: 0x0165
+            Value UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #304 [hci1] 10.956728
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9              #305 [hci1] 10.956827
+      ATT: Write Request (0x12) len 4
+        Handle: 0x0123
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5    #306 [hci1] 11.010454
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #305: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5              #307 [hci1] 11.080395
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #308 [hci1] 11.096409
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #309 [hci1] 11.096486
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0165-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #310 [hci1] 11.150382
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #309: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9              #311 [hci1] 11.220387
+      ATT: Error Response (0x01) len 4
+        Read By Type Request (0x08)
+        Handle: 0x0165
+        Error: Attribute Not Found (0x0a)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #312 [hci1] 11.236308
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #313 [hci1] 11.236336
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #314 [hci1] 11.290392
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #313: len 11 (1 Kb/s)
+        Latency: 54 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #315 [hci1] 11.360627
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #316 [hci1] 11.361240
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #317 [hci1] 11.361401
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #318 [hci1] 11.376384
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #319 [hci1] 11.376486
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #320 [hci1] 11.376505
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #321 [hci1] 11.376530
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #322 [hci1] 11.430373
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #321: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #323 [hci1] 11.500782
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #324 [hci1] 11.501194
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #325 [hci1] 11.501377
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #326 [hci1] 11.516815
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #327 [hci1] 11.517024
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #328 [hci1] 11.517040
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #329 [hci1] 11.517177
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #330 [hci1] 11.570314
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #329: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #331 [hci1] 11.640748
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #332 [hci1] 11.641149
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #333 [hci1] 11.641623
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #334 [hci1] 11.656419
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #335 [hci1] 11.656493
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #336 [hci1] 11.656512
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #337 [hci1] 11.656567
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x00de-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #338 [hci1] 11.710315
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #337: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #339 [hci1] 11.780581
+> ACL Data RX: Handle 2610 flags 0x01 dlen 14             #340 [hci1] 11.781033
+      ATT: Read By Type Response (0x09) len 36
+        Attribute data length: 7
+        Attribute data list: 5 entries
+        Handle: 0x00e0
+        Value: 12e100ce2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00e1
+            Value UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x0121
+        Value: 122201c42b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0122
+            Value UUID: Sink ASE (0x2bc4)
+        Handle: 0x012d
+        Value: 1c2e01c62b
+            Properties: 0x1c
+              Write Without Response (0x04)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x012e
+            Value UUID: ASE Control Point (0x2bc6)
+        Handle: 0x0161
+        Value: 126201c82b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0162
+            Value UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0164
+        Value: 0c6501c72b
+            Properties: 0x0c
+              Write Without Response (0x04)
+              Write (0x08)
+            Value Handle: 0x0165
+            Value UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #341 [hci1] 11.796669
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #342 [hci1] 11.796690
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9              #343 [hci1] 11.796724
+      ATT: Find Information Request (0x04) len 4
+        Handle range: 0x012e-0xffff
+> HCI Event: Number of Completed Packets (0x13) plen 5    #344 [hci1] 11.850482
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #343: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #345 [hci1] 11.920673
+> ACL Data RX: Handle 2610 flags 0x01 dlen 11             #346 [hci1] 11.920936
+      ATT: Find Information Response (0x05) len 33
+        Format: UUID-16 (0x01)
+        Handle: 0x012e
+        UUID: ASE Control Point (0x2bc6)
+        Handle: 0x012f
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0160
+        UUID: Primary Service (0x2800)
+        Handle: 0x0161
+        UUID: Characteristic (0x2803)
+        Handle: 0x0162
+        UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0163
+        UUID: Client Characteristic Configuration (0x2902)
+        Handle: 0x0164
+        UUID: Characteristic (0x2803)
+        Handle: 0x0165
+        UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #347 [hci1] 11.936519
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #348 [hci1] 11.936543
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 9              #349 [hci1] 11.936638
+      ATT: Write Request (0x12) len 4
+        Handle: 0x012f
+          Data: 0100
+> HCI Event: Number of Completed Packets (0x13) plen 5    #350 [hci1] 11.990426
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #349: len 9 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 5              #351 [hci1] 12.060397
+      ATT: Write Response (0x13) len 0
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #352 [hci1] 12.076470
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #353 [hci1] 12.076501
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0001-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #354 [hci1] 12.130327
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #353: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #355 [hci1] 12.200691
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #356 [hci1] 12.201160
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #357 [hci1] 12.201379
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0002
+        Value: 0a0300002a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0003
+            Value UUID: Device Name (0x2a00)
+        Handle: 0x0004
+        Value: 0a0500012a
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0005
+            Value UUID: Appearance (0x2a01)
+        Handle: 0x0006
+        Value: 4e07000945
+            Properties: 0x4e
+              Read (0x02)
+              Write Without Response (0x04)
+              Write (0x08)
+              Authorize (0x40)
+              Extended Properties (0x80)
+            Value Handle: 0x0007
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0008
+        Value: 020900042a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0009
+            Value UUID: Peripheral Preferred Connection Parameters (0x2a04)
+        Handle: 0x000a
+        Value: 120b00192a
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x000b
+            Value UUID: Battery Level (0x2a19)
+        Handle: 0x000e
+        Value: 020f00a62a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x000f
+            Value UUID: Central Address Resolution (0x2aa6)
+        Handle: 0x0041
+        Value: 204200052a
+            Properties: 0x20
+              Indicate (0x20)
+            Value Handle: 0x0042
+            Value UUID: Service Changed (0x2a05)
+        Handle: 0x0044
+        Value: 0a4500292b
+            Properties: 0x0a
+              Read (0x02)
+              Write (0x08)
+            Value Handle: 0x0045
+            Value UUID: Client Supported Features (0x2b29)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #358 [hci1] 12.216419
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #359 [hci1] 12.216526
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #360 [hci1] 12.216531
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #361 [hci1] 12.216532
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0045-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #362 [hci1] 12.270345
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #361: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #363 [hci1] 12.340657
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #364 [hci1] 12.341105
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #365 [hci1] 12.341354
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x0046
+        Value: 0247003a2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0047
+            Value UUID: Server Supported Features (0x2b3a)
+        Handle: 0x0081
+        Value: 0282000945
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0082
+            Value UUID: Unknown (0x4509)
+        Handle: 0x0083
+        Value: 028400232a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0084
+            Value UUID: System ID (0x2a23)
+        Handle: 0x0085
+        Value: 028600242a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0086
+            Value UUID: Model Number String (0x2a24)
+        Handle: 0x0087
+        Value: 028800252a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0088
+            Value UUID: Serial Number String (0x2a25)
+        Handle: 0x0089
+        Value: 028a00262a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008a
+            Value UUID: Firmware Revision String (0x2a26)
+        Handle: 0x008b
+        Value: 028c00272a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008c
+            Value UUID: Hardware Revision String (0x2a27)
+        Handle: 0x008d
+        Value: 028e00282a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x008e
+            Value UUID: Software Revision String (0x2a28)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #366 [hci1] 12.356397
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #367 [hci1] 12.356508
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #368 [hci1] 12.356513
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #369 [hci1] 12.356594
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x008e-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #370 [hci1] 12.410309
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #369: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #371 [hci1] 12.480635
+> ACL Data RX: Handle 2610 flags 0x01 dlen 27             #372 [hci1] 12.481034
+> ACL Data RX: Handle 2610 flags 0x01 dlen 8              #373 [hci1] 12.481400
+      ATT: Read By Type Response (0x09) len 57
+        Attribute data length: 7
+        Attribute data list: 8 entries
+        Handle: 0x008f
+        Value: 029000292a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0090
+            Value UUID: Manufacturer Name String (0x2a29)
+        Handle: 0x0091
+        Value: 0292002a2a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0092
+            Value UUID: IEEE 11073-20601 Regulatory Cert. Data List (0x2a2a)
+        Handle: 0x0093
+        Value: 029400502a
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0094
+            Value UUID: PnP ID (0x2a50)
+        Handle: 0x0095
+        Value: 0296002234
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0096
+            Value UUID: Unknown (0x3422)
+        Handle: 0x0098
+        Value: 029900ff2b
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x0099
+            Value UUID: Unknown (0x2bff)
+        Handle: 0x00d1
+        Value: 12d200c92b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00d2
+            Value UUID: Sink PAC (0x2bc9)
+        Handle: 0x00d4
+        Value: 1ad500ca2b
+            Properties: 0x1a
+              Read (0x02)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x00d5
+            Value UUID: Sink Audio Locations (0x2bca)
+        Handle: 0x00dd
+        Value: 12de00cd2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00de
+            Value UUID: Available Audio Contexts (0x2bcd)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #374 [hci1] 12.496506
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #375 [hci1] 12.496605
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #376 [hci1] 12.496625
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #377 [hci1] 12.496718
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x00de-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #378 [hci1] 12.550293
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #377: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #379 [hci1] 12.620630
+> ACL Data RX: Handle 2610 flags 0x01 dlen 14             #380 [hci1] 12.620959
+      ATT: Read By Type Response (0x09) len 36
+        Attribute data length: 7
+        Attribute data list: 5 entries
+        Handle: 0x00e0
+        Value: 12e100ce2b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x00e1
+            Value UUID: Supported Audio Contexts (0x2bce)
+        Handle: 0x0121
+        Value: 122201c42b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0122
+            Value UUID: Sink ASE (0x2bc4)
+        Handle: 0x012d
+        Value: 1c2e01c62b
+            Properties: 0x1c
+              Write Without Response (0x04)
+              Write (0x08)
+              Notify (0x10)
+            Value Handle: 0x012e
+            Value UUID: ASE Control Point (0x2bc6)
+        Handle: 0x0161
+        Value: 126201c82b
+            Properties: 0x12
+              Read (0x02)
+              Notify (0x10)
+            Value Handle: 0x0162
+            Value UUID: Broadcast Receive State (0x2bc8)
+        Handle: 0x0164
+        Value: 0c6501c72b
+            Properties: 0x0c
+              Write Without Response (0x04)
+              Write (0x08)
+            Value Handle: 0x0165
+            Value UUID: Broadcast Audio Scan Control Point (0x2bc7)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #381 [hci1] 12.636525
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #382 [hci1] 12.636537
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #383 [hci1] 12.636589
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0165-0xffff
+        Attribute type: Characteristic (0x2803)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #384 [hci1] 12.690284
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #383: len 11 (1 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9              #385 [hci1] 12.830374
+      ATT: Error Response (0x01) len 4
+        Read By Type Request (0x08)
+        Handle: 0x0165
+        Error: Attribute Not Found (0x0a)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #386 [hci1] 12.836510
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 27             #387 [hci1] 14.876520
+< ACL Data TX: Handle 2610 flags 0x01 dlen 10             #388 [hci1] 14.876528
+      ATT: Write Command (0x52) len 32
+        Handle: 0x012e
+          Data: 010101020206000000001302010302020105030100000003042800020501
+> HCI Event: Number of Completed Packets (0x13) plen 5    #389 [hci1] 14.930329
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #387: len 27 (4 Kb/s)
+        Latency: 53 msec (34-64 msec ~53 msec)
+> HCI Event: Number of Completed Packets (0x13) plen 5    #390 [hci1] 14.930791
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #388: len 10 (1 Kb/s)
+        Latency: 54 msec (34-64 msec ~54 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #391 [hci1] 15.070448
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x012e
+          Data: 0101010000
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #392 [hci1] 15.076620
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 27             #393 [hci1] 15.280651
+> ACL Data RX: Handle 2610 flags 0x01 dlen 24             #394 [hci1] 15.281192
+      ATT: Handle Value Notification (0x1b) len 46
+        Handle: 0x0122
+          Data: 01010003020a00409c00409c0000000000000006000000001302010302020105030100000003042800020501
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #395 [hci1] 15.296550
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #396 [hci1] 15.296699
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: LE Set Connected... (0x08|0x0062) plen 24  #397 [hci1] 15.406319
+        CIG ID: 0x00
+        Central to Peripheral SDU Interval: 7500 us (0x001d4c)
+        Peripheral to Central SDU Interval: 7500 us (0x001d4c)
+        SCA: 201 - 500 ppm (0x00)
+        Packing: Sequential (0x00)
+        Framing: Unframed (0x00)
+        Central to Peripheral Maximum Latency: 8 ms (0x0008)
+        Peripheral to Central Maximum Latency: 8 ms (0x0008)
+        Number of CIS: 1
+        CIS ID: 0x00
+        Central to Peripheral Maximum SDU Size: 30
+        Peripheral to Central Maximum SDU Size: 0
+        Central to Peripheral PHY: LE 2M (0x02)
+        Peripheral to Central PHY: LE 2M (0x02)
+        Central to Peripheral Retransmission attempts: 0x02
+        Peripheral to Central Retransmission attempts: 0x00
+> HCI Event: Command Complete (0x0e) plen 8               #398 [hci1] 15.407159
+      LE Set Connected Isochronous Group Parameters (0x08|0x0062) ncmd 1
+        Status: Success (0x00)
+        CIG ID: 0x00
+        Number of Handles: 1
+        Connection Handle #0: 1410
+< ACL Data TX: Handle 2610 flags 0x00 dlen 25             #399 [hci1] 15.416437
+      ATT: Write Command (0x52) len 20
+        Handle: 0x012e
+          Data: 02010100004c1d0000021e00020800409c00
+> HCI Event: Number of Completed Packets (0x13) plen 5    #400 [hci1] 15.420314
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #399: len 25 (66 Kb/s)
+        Latency: 3 msec (3-64 msec ~28 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #401 [hci1] 15.490492
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x012e
+          Data: 0201010000
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #402 [hci1] 15.496417
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 24             #403 [hci1] 15.630535
+      ATT: Handle Value Notification (0x1b) len 19
+        Handle: 0x0122
+          Data: 010200004c1d0000021e00020800409c00
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #404 [hci1] 15.636415
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 11             #405 [hci1] 15.727730
+      ATT: Write Command (0x52) len 6
+        Handle: 0x012e
+          Data: 03010100
+> HCI Event: Number of Completed Packets (0x13) plen 5    #406 [hci1] 15.770266
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #405: len 11 (2 Kb/s)
+        Latency: 42 msec (3-64 msec ~35 msec)
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #407 [hci1] 15.910305
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x012e
+          Data: 0301010000
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #408 [hci1] 15.918232
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #409 [hci1] 16.050288
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x0122
+          Data: 0103000000
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #410 [hci1] 16.057319
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< HCI Command: LE Create Connecte.. (0x08|0x0064) plen 5  #411 [hci1] 16.138739
+        Number of CIS: 1
+        CIS Handle: 1410
+        ACL Handle: 2610
+> HCI Event: Command Status (0x0f) plen 4                 #412 [hci1] 16.139578
+      LE Create Connected Isochronous Stream (0x08|0x0064) ncmd 1
+        Status: Success (0x00)
+> HCI Event: LE Meta Event (0x3e) plen 43                 #413 [hci1] 16.473425
+      Unknown (0x2a)
+        00 82 05 5a 06 00 5a 06 00 5a 06 00 5a 06 00 02  ...Z..Z..Z..Z...
+        02 03 01 00 01 01 1e 00 00 00 06 00 1e 02 00 1e  ................
+        00 00 00 4c 1d 00 4c 1d 00 00                    ...L..L...      
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #414 [hci1] 16.540414
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x0122
+          Data: 0104000000
+< HCI Command: LE Setup Isochron.. (0x08|0x006e) plen 13  #415 [hci1] 16.556450
+        Handle: 1410
+        Data Path Direction: Input (Host to Controller) (0x00)
+        Data Path: HCI (0x00)
+        Coding Format: Transparent (0x03)
+        Company Codec ID: Ericsson Technology Licensing (0)
+        Vendor Codec ID: 0
+        Controller Delay: 0 us (0x000000)
+        Codec Configuration Length: 0
+        Codec Configuration: 
+> HCI Event: Command Complete (0x0e) plen 6               #416 [hci1] 16.557167
+      LE Setup Isochronous Data Path (0x08|0x006e) ncmd 1
+        Status: Success (0x00)
+        Handle: 1410
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #417 [hci1] 16.576363
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #418 [hci1] 16.576499
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #419 [hci1] 16.576635
+> HCI Event: Number of Completed Packets (0x13) plen 5    #420 [hci1] 16.577730
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #421 [hci1] 16.578118
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #422 [hci1] 16.596580
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #423 [hci1] 16.596620
+> HCI Event: Number of Completed Packets (0x13) plen 5    #424 [hci1] 16.597735
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #425 [hci1] 16.598032
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #426 [hci1] 16.616721
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #427 [hci1] 16.617002
+> HCI Event: Number of Completed Packets (0x13) plen 5    #428 [hci1] 16.617741
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #429 [hci1] 16.618221
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #430 [hci1] 16.636668
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #431 [hci1] 16.636838
+> HCI Event: Number of Completed Packets (0x13) plen 5    #432 [hci1] 16.637825
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #433 [hci1] 16.638294
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #434 [hci1] 16.656485
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #435 [hci1] 16.656496
+> HCI Event: Number of Completed Packets (0x13) plen 5    #436 [hci1] 16.657495
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #437 [hci1] 16.657983
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #438 [hci1] 16.676727
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #439 [hci1] 16.676918
+> HCI Event: Number of Completed Packets (0x13) plen 5    #440 [hci1] 16.677849
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #441 [hci1] 16.678212
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #442 [hci1] 16.696752
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #443 [hci1] 16.696922
+> HCI Event: Number of Completed Packets (0x13) plen 5    #444 [hci1] 16.698084
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #445 [hci1] 16.698350
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #446 [hci1] 16.716787
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #447 [hci1] 16.717030
+> HCI Event: Number of Completed Packets (0x13) plen 5    #448 [hci1] 16.717906
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #449 [hci1] 16.718208
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #450 [hci1] 16.736847
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #451 [hci1] 16.737116
+> HCI Event: Number of Completed Packets (0x13) plen 5    #452 [hci1] 16.737972
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #453 [hci1] 16.738296
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #454 [hci1] 16.756875
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #455 [hci1] 16.757126
+> HCI Event: Number of Completed Packets (0x13) plen 5    #456 [hci1] 16.758120
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #457 [hci1] 16.758653
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #458 [hci1] 16.776895
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #459 [hci1] 16.777086
+> HCI Event: Number of Completed Packets (0x13) plen 5    #460 [hci1] 16.778099
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #461 [hci1] 16.778317
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #462 [hci1] 16.796821
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #463 [hci1] 16.797066
+> HCI Event: Number of Completed Packets (0x13) plen 5    #464 [hci1] 16.797854
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #465 [hci1] 16.798193
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #466 [hci1] 16.816497
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #467 [hci1] 16.816523
+> HCI Event: Number of Completed Packets (0x13) plen 5    #468 [hci1] 16.817691
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #469 [hci1] 16.818071
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #470 [hci1] 16.836484
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #471 [hci1] 16.836518
+> HCI Event: Number of Completed Packets (0x13) plen 5    #472 [hci1] 16.837516
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #473 [hci1] 16.837878
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #474 [hci1] 16.856417
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #475 [hci1] 16.856503
+> HCI Event: Number of Completed Packets (0x13) plen 5    #476 [hci1] 16.857494
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #477 [hci1] 16.857830
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #478 [hci1] 16.876497
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #479 [hci1] 16.876506
+> HCI Event: Number of Completed Packets (0x13) plen 5    #480 [hci1] 16.877753
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #481 [hci1] 16.878079
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #482 [hci1] 16.896537
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #483 [hci1] 16.896548
+> HCI Event: Number of Completed Packets (0x13) plen 5    #484 [hci1] 16.897627
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #485 [hci1] 16.898004
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #486 [hci1] 16.916498
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #487 [hci1] 16.916556
+> HCI Event: Number of Completed Packets (0x13) plen 5    #488 [hci1] 16.917661
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #489 [hci1] 16.917906
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #490 [hci1] 16.936603
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #491 [hci1] 16.936774
+> HCI Event: Number of Completed Packets (0x13) plen 5    #492 [hci1] 16.937810
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #493 [hci1] 16.938138
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #494 [hci1] 16.956593
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #495 [hci1] 16.956727
+> HCI Event: Number of Completed Packets (0x13) plen 5    #496 [hci1] 16.957731
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #497 [hci1] 16.957942
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #498 [hci1] 16.976615
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #499 [hci1] 16.976802
+> HCI Event: Number of Completed Packets (0x13) plen 5    #500 [hci1] 16.977770
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #501 [hci1] 16.977990
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #502 [hci1] 16.996576
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #503 [hci1] 16.996773
+> HCI Event: Number of Completed Packets (0x13) plen 5    #504 [hci1] 16.997819
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #505 [hci1] 16.998144
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #506 [hci1] 17.016489
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #507 [hci1] 17.016500
+> HCI Event: Number of Completed Packets (0x13) plen 5    #508 [hci1] 17.017552
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #509 [hci1] 17.017861
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #510 [hci1] 17.036374
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #511 [hci1] 17.036465
+> HCI Event: Number of Completed Packets (0x13) plen 5    #512 [hci1] 17.037392
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #513 [hci1] 17.037750
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #514 [hci1] 17.056387
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #515 [hci1] 17.056469
+> HCI Event: Number of Completed Packets (0x13) plen 5    #516 [hci1] 17.057543
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #517 [hci1] 17.057966
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #518 [hci1] 17.076515
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #519 [hci1] 17.076523
+> HCI Event: Number of Completed Packets (0x13) plen 5    #520 [hci1] 17.077677
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #521 [hci1] 17.077985
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #522 [hci1] 17.096481
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #523 [hci1] 17.096487
+> HCI Event: Number of Completed Packets (0x13) plen 5    #524 [hci1] 17.097583
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #525 [hci1] 17.098025
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #526 [hci1] 17.116445
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #527 [hci1] 17.116543
+> HCI Event: Number of Completed Packets (0x13) plen 5    #528 [hci1] 17.117568
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #529 [hci1] 17.118032
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #530 [hci1] 17.136439
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #531 [hci1] 17.136528
+> HCI Event: Number of Completed Packets (0x13) plen 5    #532 [hci1] 17.137442
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #533 [hci1] 17.137752
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #534 [hci1] 17.156426
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #535 [hci1] 17.156508
+> HCI Event: Number of Completed Packets (0x13) plen 5    #536 [hci1] 17.157482
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #537 [hci1] 17.157760
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #538 [hci1] 17.176428
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #539 [hci1] 17.176532
+> HCI Event: Number of Completed Packets (0x13) plen 5    #540 [hci1] 17.177553
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #541 [hci1] 17.178240
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #542 [hci1] 17.196453
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #543 [hci1] 17.196569
+> HCI Event: Number of Completed Packets (0x13) plen 5    #544 [hci1] 17.197626
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #545 [hci1] 17.197922
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #546 [hci1] 17.216467
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #547 [hci1] 17.216474
+> HCI Event: Number of Completed Packets (0x13) plen 5    #548 [hci1] 17.217455
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #549 [hci1] 17.217977
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #550 [hci1] 17.236487
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #551 [hci1] 17.236494
+> HCI Event: Number of Completed Packets (0x13) plen 5    #552 [hci1] 17.237592
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #553 [hci1] 17.238157
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #554 [hci1] 17.256508
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #555 [hci1] 17.256536
+> HCI Event: Number of Completed Packets (0x13) plen 5    #556 [hci1] 17.257522
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #557 [hci1] 17.257904
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #558 [hci1] 17.276577
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #559 [hci1] 17.276829
+> HCI Event: Number of Completed Packets (0x13) plen 5    #560 [hci1] 17.277713
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #561 [hci1] 17.278079
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #562 [hci1] 17.296758
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #563 [hci1] 17.296848
+> HCI Event: Number of Completed Packets (0x13) plen 5    #564 [hci1] 17.298010
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #565 [hci1] 17.298327
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #566 [hci1] 17.316664
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #567 [hci1] 17.316893
+> HCI Event: Number of Completed Packets (0x13) plen 5    #568 [hci1] 17.317777
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #569 [hci1] 17.318128
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #570 [hci1] 17.336704
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #571 [hci1] 17.336765
+> HCI Event: Number of Completed Packets (0x13) plen 5    #572 [hci1] 17.337775
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #573 [hci1] 17.338111
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #574 [hci1] 17.356504
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #575 [hci1] 17.356516
+> HCI Event: Number of Completed Packets (0x13) plen 5    #576 [hci1] 17.357640
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #577 [hci1] 17.358116
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #578 [hci1] 17.376460
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #579 [hci1] 17.376558
+> HCI Event: Number of Completed Packets (0x13) plen 5    #580 [hci1] 17.377445
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #581 [hci1] 17.377869
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #582 [hci1] 17.396415
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #583 [hci1] 17.396467
+> HCI Event: Number of Completed Packets (0x13) plen 5    #584 [hci1] 17.397560
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #585 [hci1] 17.397912
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #586 [hci1] 17.416459
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #587 [hci1] 17.416509
+> HCI Event: Number of Completed Packets (0x13) plen 5    #588 [hci1] 17.417737
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #589 [hci1] 17.418038
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #590 [hci1] 17.436449
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #591 [hci1] 17.436458
+> HCI Event: Number of Completed Packets (0x13) plen 5    #592 [hci1] 17.437650
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #593 [hci1] 17.437911
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #594 [hci1] 17.456502
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #595 [hci1] 17.456509
+> HCI Event: Number of Completed Packets (0x13) plen 5    #596 [hci1] 17.457568
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #597 [hci1] 17.457949
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #598 [hci1] 17.476524
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #599 [hci1] 17.476534
+> HCI Event: Number of Completed Packets (0x13) plen 5    #600 [hci1] 17.477771
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #601 [hci1] 17.478199
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #602 [hci1] 17.496535
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #603 [hci1] 17.496573
+> HCI Event: Number of Completed Packets (0x13) plen 5    #604 [hci1] 17.497697
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #605 [hci1] 17.498043
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #606 [hci1] 17.516577
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #607 [hci1] 17.516616
+> HCI Event: Number of Completed Packets (0x13) plen 5    #608 [hci1] 17.517701
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #609 [hci1] 17.517997
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #610 [hci1] 17.536505
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #611 [hci1] 17.536543
+> HCI Event: Number of Completed Packets (0x13) plen 5    #612 [hci1] 17.537700
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #613 [hci1] 17.538081
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #614 [hci1] 17.556445
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #615 [hci1] 17.556490
+> HCI Event: Number of Completed Packets (0x13) plen 5    #616 [hci1] 17.557423
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #617 [hci1] 17.557763
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #618 [hci1] 17.576455
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #619 [hci1] 17.576498
+> HCI Event: Number of Completed Packets (0x13) plen 5    #620 [hci1] 17.577499
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #621 [hci1] 17.577820
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #622 [hci1] 17.596513
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #623 [hci1] 17.596520
+> HCI Event: Number of Completed Packets (0x13) plen 5    #624 [hci1] 17.597874
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #625 [hci1] 17.598119
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #626 [hci1] 17.616493
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #627 [hci1] 17.616562
+> HCI Event: Number of Completed Packets (0x13) plen 5    #628 [hci1] 17.617588
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #629 [hci1] 17.617951
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #630 [hci1] 17.636463
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #631 [hci1] 17.636548
+> HCI Event: Number of Completed Packets (0x13) plen 5    #632 [hci1] 17.637583
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #633 [hci1] 17.637825
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #634 [hci1] 17.656458
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #635 [hci1] 17.656537
+> HCI Event: Number of Completed Packets (0x13) plen 5    #636 [hci1] 17.657548
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #637 [hci1] 17.657986
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ACL Data TX: Handle 2610 flags 0x00 dlen 15             #638 [hci1] 17.666386
+      ATT: Write Command (0x52) len 10
+        Handle: 0x012e
+          Data: 070101040302ff0f
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #639 [hci1] 17.676410
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #640 [hci1] 17.676445
+> HCI Event: Number of Completed Packets (0x13) plen 5    #641 [hci1] 17.677443
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #642 [hci1] 17.677826
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #643 [hci1] 17.696428
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #644 [hci1] 17.696471
+> HCI Event: Number of Completed Packets (0x13) plen 5    #645 [hci1] 17.697501
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #646 [hci1] 17.697782
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #647 [hci1] 17.716422
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #648 [hci1] 17.716457
+> HCI Event: Number of Completed Packets (0x13) plen 5    #649 [hci1] 17.717554
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #650 [hci1] 17.718069
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #651 [hci1] 17.730272
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+        #638: len 15 (1 Kb/s)
+        Latency: 63 msec (3-64 msec ~49 msec)
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #652 [hci1] 17.736396
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #653 [hci1] 17.736465
+> HCI Event: Number of Completed Packets (0x13) plen 5    #654 [hci1] 17.737382
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #655 [hci1] 17.737789
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #656 [hci1] 17.756418
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #657 [hci1] 17.756492
+> HCI Event: Number of Completed Packets (0x13) plen 5    #658 [hci1] 17.757501
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #659 [hci1] 17.757830
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #660 [hci1] 17.776405
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #661 [hci1] 17.776457
+> HCI Event: Number of Completed Packets (0x13) plen 5    #662 [hci1] 17.777668
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #663 [hci1] 17.778031
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #664 [hci1] 17.796422
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #665 [hci1] 17.796461
+> HCI Event: Number of Completed Packets (0x13) plen 5    #666 [hci1] 17.797462
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #667 [hci1] 17.797821
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 12             #668 [hci1] 17.800342
+      ATT: Handle Value Notification (0x1b) len 7
+        Handle: 0x012e
+          Data: 0701010000
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #669 [hci1] 17.816500
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #670 [hci1] 17.816562
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #671 [hci1] 17.816632
+> HCI Event: Number of Completed Packets (0x13) plen 5    #672 [hci1] 17.817693
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #673 [hci1] 17.818075
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #674 [hci1] 17.836494
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #675 [hci1] 17.836646
+> HCI Event: Number of Completed Packets (0x13) plen 5    #676 [hci1] 17.837743
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #677 [hci1] 17.838053
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #678 [hci1] 17.856482
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #679 [hci1] 17.856538
+> HCI Event: Number of Completed Packets (0x13) plen 5    #680 [hci1] 17.857532
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #681 [hci1] 17.858045
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #682 [hci1] 17.876482
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #683 [hci1] 17.876493
+> HCI Event: Number of Completed Packets (0x13) plen 5    #684 [hci1] 17.877536
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #685 [hci1] 17.877804
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #686 [hci1] 17.896467
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #687 [hci1] 17.896539
+> HCI Event: Number of Completed Packets (0x13) plen 5    #688 [hci1] 17.897658
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #689 [hci1] 17.898142
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #690 [hci1] 17.916425
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #691 [hci1] 17.916536
+> HCI Event: Number of Completed Packets (0x13) plen 5    #692 [hci1] 17.917586
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #693 [hci1] 17.917846
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #694 [hci1] 17.936497
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #695 [hci1] 17.936505
+> HCI Event: Number of Completed Packets (0x13) plen 5    #696 [hci1] 17.937530
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #697 [hci1] 17.937950
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 16             #698 [hci1] 17.940372
+      ATT: Handle Value Notification (0x1b) len 11
+        Handle: 0x0122
+          Data: 01040000040302ff0f
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #699 [hci1] 17.956591
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #700 [hci1] 17.956616
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #701 [hci1] 17.956739
+> HCI Event: Number of Completed Packets (0x13) plen 5    #702 [hci1] 17.957972
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #703 [hci1] 17.958375
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #704 [hci1] 17.976494
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #705 [hci1] 17.976501
+> HCI Event: Number of Completed Packets (0x13) plen 5    #706 [hci1] 17.977539
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #707 [hci1] 17.977997
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #708 [hci1] 17.996514
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #709 [hci1] 17.996680
+> HCI Event: Number of Completed Packets (0x13) plen 5    #710 [hci1] 17.997555
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #711 [hci1] 17.997935
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #712 [hci1] 18.016506
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #713 [hci1] 18.016517
+> HCI Event: Number of Completed Packets (0x13) plen 5    #714 [hci1] 18.017740
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #715 [hci1] 18.018276
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #716 [hci1] 18.036416
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #717 [hci1] 18.036490
+> HCI Event: Number of Completed Packets (0x13) plen 5    #718 [hci1] 18.037439
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #719 [hci1] 18.037805
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #720 [hci1] 18.056394
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #721 [hci1] 18.056455
+> HCI Event: Number of Completed Packets (0x13) plen 5    #722 [hci1] 18.057441
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #723 [hci1] 18.057902
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #724 [hci1] 18.076337
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #725 [hci1] 18.076446
+> HCI Event: Number of Completed Packets (0x13) plen 5    #726 [hci1] 18.077352
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #727 [hci1] 18.077956
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #728 [hci1] 18.096438
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #729 [hci1] 18.096506
+> HCI Event: Number of Completed Packets (0x13) plen 5    #730 [hci1] 18.097470
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #731 [hci1] 18.097855
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #732 [hci1] 18.116424
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #733 [hci1] 18.116459
+> HCI Event: Number of Completed Packets (0x13) plen 5    #734 [hci1] 18.117540
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #735 [hci1] 18.117823
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #736 [hci1] 18.136494
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #737 [hci1] 18.136505
+> HCI Event: Number of Completed Packets (0x13) plen 5    #738 [hci1] 18.137791
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #739 [hci1] 18.138184
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #740 [hci1] 18.156528
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #741 [hci1] 18.156541
+> HCI Event: Number of Completed Packets (0x13) plen 5    #742 [hci1] 18.157622
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #743 [hci1] 18.158044
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #744 [hci1] 18.176585
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #745 [hci1] 18.176723
+> HCI Event: Number of Completed Packets (0x13) plen 5    #746 [hci1] 18.177646
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #747 [hci1] 18.178043
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #748 [hci1] 18.196583
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #749 [hci1] 18.196717
+> HCI Event: Number of Completed Packets (0x13) plen 5    #750 [hci1] 18.197809
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #751 [hci1] 18.198101
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #752 [hci1] 18.216501
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #753 [hci1] 18.216513
+> HCI Event: Number of Completed Packets (0x13) plen 5    #754 [hci1] 18.217618
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #755 [hci1] 18.217888
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #756 [hci1] 18.236421
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #757 [hci1] 18.236522
+> HCI Event: Number of Completed Packets (0x13) plen 5    #758 [hci1] 18.237520
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #759 [hci1] 18.237918
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #760 [hci1] 18.256472
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #761 [hci1] 18.256479
+> HCI Event: Number of Completed Packets (0x13) plen 5    #762 [hci1] 18.257752
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #763 [hci1] 18.257996
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #764 [hci1] 18.276456
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #765 [hci1] 18.276499
+> HCI Event: Number of Completed Packets (0x13) plen 5    #766 [hci1] 18.277478
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #767 [hci1] 18.277882
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #768 [hci1] 18.296488
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #769 [hci1] 18.296670
+> HCI Event: Number of Completed Packets (0x13) plen 5    #770 [hci1] 18.297606
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #771 [hci1] 18.297894
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #772 [hci1] 18.316818
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #773 [hci1] 18.317019
+> HCI Event: Number of Completed Packets (0x13) plen 5    #774 [hci1] 18.318105
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #775 [hci1] 18.318553
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #776 [hci1] 18.336631
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #777 [hci1] 18.336840
+> HCI Event: Number of Completed Packets (0x13) plen 5    #778 [hci1] 18.337837
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #779 [hci1] 18.338058
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #780 [hci1] 18.356855
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #781 [hci1] 18.357043
+> HCI Event: Number of Completed Packets (0x13) plen 5    #782 [hci1] 18.357939
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #783 [hci1] 18.358416
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #784 [hci1] 18.376754
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #785 [hci1] 18.376976
+> HCI Event: Number of Completed Packets (0x13) plen 5    #786 [hci1] 18.378195
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #787 [hci1] 18.378381
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #788 [hci1] 18.396458
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #789 [hci1] 18.396620
+> HCI Event: Number of Completed Packets (0x13) plen 5    #790 [hci1] 18.397451
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #791 [hci1] 18.397879
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #792 [hci1] 18.416425
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #793 [hci1] 18.416451
+> HCI Event: Number of Completed Packets (0x13) plen 5    #794 [hci1] 18.417679
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #795 [hci1] 18.417793
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #796 [hci1] 18.436506
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #797 [hci1] 18.436515
+> HCI Event: Number of Completed Packets (0x13) plen 5    #798 [hci1] 18.437761
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #799 [hci1] 18.438048
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #800 [hci1] 18.456435
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #801 [hci1] 18.456472
+> HCI Event: Number of Completed Packets (0x13) plen 5    #802 [hci1] 18.457526
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #803 [hci1] 18.457895
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #804 [hci1] 18.476500
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #805 [hci1] 18.476512
+> HCI Event: Number of Completed Packets (0x13) plen 5    #806 [hci1] 18.477540
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #807 [hci1] 18.477841
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #808 [hci1] 18.496457
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #809 [hci1] 18.496579
+> HCI Event: Number of Completed Packets (0x13) plen 5    #810 [hci1] 18.497633
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #811 [hci1] 18.497972
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #812 [hci1] 18.516453
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #813 [hci1] 18.516529
+> HCI Event: Number of Completed Packets (0x13) plen 5    #814 [hci1] 18.517455
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #815 [hci1] 18.517800
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #816 [hci1] 18.536424
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #817 [hci1] 18.536433
+> HCI Event: Number of Completed Packets (0x13) plen 5    #818 [hci1] 18.537536
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #819 [hci1] 18.537817
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #820 [hci1] 18.556510
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #821 [hci1] 18.556592
+> HCI Event: Number of Completed Packets (0x13) plen 5    #822 [hci1] 18.557702
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #823 [hci1] 18.558137
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #824 [hci1] 18.576461
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #825 [hci1] 18.576552
+> HCI Event: Number of Completed Packets (0x13) plen 5    #826 [hci1] 18.577529
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #827 [hci1] 18.577867
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #828 [hci1] 18.596509
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #829 [hci1] 18.596520
+> HCI Event: Number of Completed Packets (0x13) plen 5    #830 [hci1] 18.597507
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #831 [hci1] 18.597859
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #832 [hci1] 18.616525
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #833 [hci1] 18.616537
+> HCI Event: Number of Completed Packets (0x13) plen 5    #834 [hci1] 18.617719
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #835 [hci1] 18.618184
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #836 [hci1] 18.636498
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #837 [hci1] 18.636638
+> HCI Event: Number of Completed Packets (0x13) plen 5    #838 [hci1] 18.637530
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #839 [hci1] 18.637963
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #840 [hci1] 18.656895
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #841 [hci1] 18.657196
+> HCI Event: Number of Completed Packets (0x13) plen 5    #842 [hci1] 18.658005
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #843 [hci1] 18.658297
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #844 [hci1] 18.676893
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #845 [hci1] 18.677120
+> HCI Event: Number of Completed Packets (0x13) plen 5    #846 [hci1] 18.678163
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #847 [hci1] 18.678551
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #848 [hci1] 18.696536
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #849 [hci1] 18.696636
+> HCI Event: Number of Completed Packets (0x13) plen 5    #850 [hci1] 18.697738
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #851 [hci1] 18.698041
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #852 [hci1] 18.716392
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #853 [hci1] 18.716459
+> HCI Event: Number of Completed Packets (0x13) plen 5    #854 [hci1] 18.717410
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #855 [hci1] 18.717853
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #856 [hci1] 18.736428
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #857 [hci1] 18.736511
+> HCI Event: Number of Completed Packets (0x13) plen 5    #858 [hci1] 18.737687
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #859 [hci1] 18.738041
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #860 [hci1] 18.756483
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #861 [hci1] 18.756535
+> HCI Event: Number of Completed Packets (0x13) plen 5    #862 [hci1] 18.757570
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #863 [hci1] 18.757897
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #864 [hci1] 18.776337
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #865 [hci1] 18.776343
+> HCI Event: Number of Completed Packets (0x13) plen 5    #866 [hci1] 18.777325
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #867 [hci1] 18.777717
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #868 [hci1] 18.796522
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #869 [hci1] 18.796533
+> HCI Event: Number of Completed Packets (0x13) plen 5    #870 [hci1] 18.797746
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #871 [hci1] 18.798123
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #872 [hci1] 18.816759
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #873 [hci1] 18.816945
+> HCI Event: Number of Completed Packets (0x13) plen 5    #874 [hci1] 18.817882
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #875 [hci1] 18.818195
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #876 [hci1] 18.836746
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #877 [hci1] 18.836904
+> HCI Event: Number of Completed Packets (0x13) plen 5    #878 [hci1] 18.837863
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #879 [hci1] 18.838147
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #880 [hci1] 18.856688
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #881 [hci1] 18.856897
+> HCI Event: Number of Completed Packets (0x13) plen 5    #882 [hci1] 18.858033
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #883 [hci1] 18.858411
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #884 [hci1] 18.876689
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #885 [hci1] 18.876954
+> HCI Event: Number of Completed Packets (0x13) plen 5    #886 [hci1] 18.877787
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #887 [hci1] 18.878099
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #888 [hci1] 18.896505
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #889 [hci1] 18.896516
+> HCI Event: Number of Completed Packets (0x13) plen 5    #890 [hci1] 18.897592
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #891 [hci1] 18.897920
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #892 [hci1] 18.916450
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #893 [hci1] 18.916484
+> HCI Event: Number of Completed Packets (0x13) plen 5    #894 [hci1] 18.917610
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #895 [hci1] 18.918018
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #896 [hci1] 18.936454
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #897 [hci1] 18.936526
+> HCI Event: Number of Completed Packets (0x13) plen 5    #898 [hci1] 18.937544
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #899 [hci1] 18.937837
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #900 [hci1] 18.957003
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #901 [hci1] 18.957279
+> HCI Event: Number of Completed Packets (0x13) plen 5    #902 [hci1] 18.958167
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #903 [hci1] 18.958473
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #904 [hci1] 18.976913
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #905 [hci1] 18.977192
+> HCI Event: Number of Completed Packets (0x13) plen 5    #906 [hci1] 18.978107
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #907 [hci1] 18.978654
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #908 [hci1] 18.996540
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #909 [hci1] 18.996554
+> HCI Event: Number of Completed Packets (0x13) plen 5    #910 [hci1] 18.997723
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #911 [hci1] 18.998069
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #912 [hci1] 19.016492
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #913 [hci1] 19.016531
+> HCI Event: Number of Completed Packets (0x13) plen 5    #914 [hci1] 19.017510
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #915 [hci1] 19.017872
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #916 [hci1] 19.036426
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #917 [hci1] 19.036501
+> HCI Event: Number of Completed Packets (0x13) plen 5    #918 [hci1] 19.037514
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #919 [hci1] 19.038043
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #920 [hci1] 19.056421
+< ISO Data TX: Handle 1410 flags 0x02 dlen 34             #921 [hci1] 19.056462
+> HCI Event: Number of Completed Packets (0x13) plen 5    #922 [hci1] 19.057436
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5    #923 [hci1] 19.057910
+        Num handles: 1
+        Handle: 1410
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9              #924 [hci1] 19.060232
+      ATT: Handle Value Notification (0x1b) len 4
+        Handle: 0x0122
+          Data: 0106
+< HCI Command: LE Remove Isochron.. (0x08|0x006f) plen 3  #925 [hci1] 19.076542
+        Connection Handle: 1410
+        Data Path Direction: Output (Controller to Host) (0x01)
+> HCI Event: Command Complete (0x0e) plen 6               #926 [hci1] 19.076989
+      LE Remove Isochronous Data Path (0x08|0x006f) ncmd 1
+        Status: Success (0x00)
+        Connection handle: 130
+< HCI Command: Disconnect (0x01|0x0006) plen 3            #927 [hci1] 19.096497
+        Handle: 1410
+        Reason: Remote User Terminated Connection (0x13)
+> HCI Event: Command Status (0x0f) plen 4                 #928 [hci1] 19.097009
+      Disconnect (0x01|0x0006) ncmd 1
+        Status: Success (0x00)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #929 [hci1] 19.116936
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> ACL Data RX: Handle 2610 flags 0x02 dlen 9              #930 [hci1] 19.200293
+      ATT: Handle Value Notification (0x1b) len 4
+        Handle: 0x0122
+          Data: 0100
+> HCI Event: Disconnect Complete (0x05) plen 4            #931 [hci1] 19.202479
+        Status: Success (0x00)
+        Handle: 1410
+        Reason: Connection Terminated By Local Host (0x16)
+< HCI Command: Host Number of Com.. (0x03|0x0035) plen 5  #932 [hci1] 19.216370
+        Num handles: 1
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Count: 1
+> HCI Event: Disconnect Complete (0x05) plen 4            #933 [hci1] 20.669864
+        Status: Success (0x00)
+        Handle: 2610 Address: DF:A9:FF:F6:B1:1A (OUI DF-A9-FF)
+        Reason: Remote User Terminated Connection (0x13)
+< HCI Command: Reset (0x03|0x0003) plen 0                 #934 [hci1] 27.046437
+> HCI Event: Command Complete (0x0e) plen 4               #935 [hci1] 27.046954
+      Reset (0x03|0x0003) ncmd 1
+        Status: Success (0x00)
+@ USER Close: main                                    {0x0001} [hci1] 27.056427
+= Close Index: 00:00:00:00:00:00                               [hci1] 27.059623
