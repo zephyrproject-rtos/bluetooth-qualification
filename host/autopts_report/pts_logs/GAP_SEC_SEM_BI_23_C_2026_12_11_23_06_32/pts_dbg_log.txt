@@ -1,0 +1,1175 @@
+7: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=02040009080202
+                         }, type=24
+TICK: 1968157: Log_common - OUT: GCR_SendToGui()
+TICK: 1968157: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=02040009080202
+                         }, type=25
+TICK: 1968157: Log_common - OUT: GCR_SendToGui()
+TICK: 1968157: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968172: Log_common - OUT: GCR_SendToGui()
+TICK: 1968172: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968172: Log_common - OUT: GCR_SendToGui()
+TICK: 1968172: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968172: Log_common - OUT: GCR_SendToGui()
+TICK: 1968172: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968172: Log_common - OUT: GCR_SendToGui()
+TICK: 1968172: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968172: Log_common - OUT: GCR_SendToGui()
+TICK: 1968172: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x048E,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x048E
+, type=0
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968188: Log_common - OUT: GCR_SendToGui()
+TICK: 1968188: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968204: Log_common - OUT: GCR_SendToGui()
+TICK: 1968204: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968204: Log_common - OUT: GCR_SendToGui()
+TICK: 1968204: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968204: Log_common - OUT: GCR_SendToGui()
+TICK: 1968204: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968204: Log_common - OUT: GCR_SendToGui()
+TICK: 1968204: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968219: Log_common - OUT: GCR_SendToGui()
+TICK: 1968219: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968219: Log_common - OUT: GCR_SendToGui()
+TICK: 1968219: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968219: Log_common - OUT: GCR_SendToGui()
+TICK: 1968219: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968219: Log_common - OUT: GCR_SendToGui()
+TICK: 1968219: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968235: Log_common - OUT: GCR_SendToGui()
+TICK: 1968235: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x04A3,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968297: Log_common - OUT: GCR_SendToGui()
+TICK: 1968297: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968297: Log_common - OUT: GCR_SendToGui()
+TICK: 1968297: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04A3
+                         }, type=24
+TICK: 1968313: Log_common - OUT: GCR_SendToGui()
+TICK: 1968313: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968313: Log_common - OUT: GCR_SendToGui()
+TICK: 1968313: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04A3
+                         }, type=24
+TICK: 1968329: Log_common - OUT: GCR_SendToGui()
+TICK: 1968329: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968329: Log_common - OUT: GCR_SendToGui()
+TICK: 1968329: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968329: Log_common - OUT: GCR_SendToGui()
+TICK: 1968329: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968344: Log_common - OUT: GCR_SendToGui()
+TICK: 1968344: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 9
+, type=0
+TICK: 1968344: Log_common - OUT: GCR_SendToGui()
+TICK: 1968344: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968344: Log_common - OUT: GCR_SendToGui()
+TICK: 1968344: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968344: Log_common - OUT: GCR_SendToGui()
+TICK: 1968344: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x04A3,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968360: Log_common - OUT: GCR_SendToGui()
+TICK: 1968360: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968360: Log_common - OUT: GCR_SendToGui()
+TICK: 1968360: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=02040009090202
+                         }, type=24
+TICK: 1968360: Log_common - OUT: GCR_SendToGui()
+TICK: 1968360: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=02040009090202
+                         }, type=25
+TICK: 1968375: Log_common - OUT: GCR_SendToGui()
+TICK: 1968375: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968375: Log_common - OUT: GCR_SendToGui()
+TICK: 1968375: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968375: Log_common - OUT: GCR_SendToGui()
+TICK: 1968375: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968375: Log_common - OUT: GCR_SendToGui()
+TICK: 1968375: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968391: Log_common - OUT: GCR_SendToGui()
+TICK: 1968391: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968391: Log_common - OUT: GCR_SendToGui()
+TICK: 1968391: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968391: Log_common - OUT: GCR_SendToGui()
+TICK: 1968391: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968391: Log_common - OUT: GCR_SendToGui()
+TICK: 1968391: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968391: Log_common - OUT: GCR_SendToGui()
+TICK: 1968391: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x04A3,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x04A3
+, type=0
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968407: Log_common - OUT: GCR_SendToGui()
+TICK: 1968407: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968422: Log_common - OUT: GCR_SendToGui()
+TICK: 1968422: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968422: Log_common - OUT: GCR_SendToGui()
+TICK: 1968422: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968422: Log_common - OUT: GCR_SendToGui()
+TICK: 1968422: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968422: Log_common - OUT: GCR_SendToGui()
+TICK: 1968422: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968438: Log_common - OUT: GCR_SendToGui()
+TICK: 1968438: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968438: Log_common - OUT: GCR_SendToGui()
+TICK: 1968438: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968438: Log_common - OUT: GCR_SendToGui()
+TICK: 1968438: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x04B5,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968454: Log_common - OUT: GCR_SendToGui()
+TICK: 1968454: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04B5
+                         }, type=24
+TICK: 1968454: Log_common - OUT: GCR_SendToGui()
+TICK: 1968454: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968454: Log_common - OUT: GCR_SendToGui()
+TICK: 1968454: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04B5
+                         }, type=24
+TICK: 1968454: Log_common - OUT: GCR_SendToGui()
+TICK: 1968454: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968454: Log_common - OUT: GCR_SendToGui()
+TICK: 1968454: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 10
+, type=0
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x04B5,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968469: Log_common - OUT: GCR_SendToGui()
+TICK: 1968469: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968485: Log_common - OUT: GCR_SendToGui()
+TICK: 1968485: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090A0202
+                         }, type=24
+TICK: 1968485: Log_common - OUT: GCR_SendToGui()
+TICK: 1968485: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090A0202
+                         }, type=25
+TICK: 1968485: Log_common - OUT: GCR_SendToGui()
+TICK: 1968485: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968500: Log_common - OUT: GCR_SendToGui()
+TICK: 1968500: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968500: Log_common - OUT: GCR_SendToGui()
+TICK: 1968500: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968500: Log_common - OUT: GCR_SendToGui()
+TICK: 1968500: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968500: Log_common - OUT: GCR_SendToGui()
+TICK: 1968500: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968500: Log_common - OUT: GCR_SendToGui()
+TICK: 1968500: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x04B5,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x04B5
+, type=0
+TICK: 1968516: Log_common - OUT: GCR_SendToGui()
+TICK: 1968516: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968532: Log_common - OUT: GCR_SendToGui()
+TICK: 1968532: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968547: Log_common - OUT: GCR_SendToGui()
+TICK: 1968547: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968547: Log_common - OUT: GCR_SendToGui()
+TICK: 1968547: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968547: Log_common - OUT: GCR_SendToGui()
+TICK: 1968547: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x04CA,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968547: Log_common - OUT: GCR_SendToGui()
+TICK: 1968547: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968563: Log_common - OUT: GCR_SendToGui()
+TICK: 1968563: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04CA
+                         }, type=24
+TICK: 1968563: Log_common - OUT: GCR_SendToGui()
+TICK: 1968563: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968563: Log_common - OUT: GCR_SendToGui()
+TICK: 1968563: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04CA
+                         }, type=24
+TICK: 1968563: Log_common - OUT: GCR_SendToGui()
+TICK: 1968563: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968563: Log_common - OUT: GCR_SendToGui()
+TICK: 1968563: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968579: Log_common - OUT: GCR_SendToGui()
+TICK: 1968579: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968579: Log_common - OUT: GCR_SendToGui()
+TICK: 1968579: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 11
+, type=0
+TICK: 1968579: Log_common - OUT: GCR_SendToGui()
+TICK: 1968579: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968579: Log_common - OUT: GCR_SendToGui()
+TICK: 1968579: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968579: Log_common - OUT: GCR_SendToGui()
+TICK: 1968579: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x04CA,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968594: Log_common - OUT: GCR_SendToGui()
+TICK: 1968594: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968594: Log_common - OUT: GCR_SendToGui()
+TICK: 1968594: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090B0202
+                         }, type=24
+TICK: 1968610: Log_common - OUT: GCR_SendToGui()
+TICK: 1968610: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090B0202
+                         }, type=25
+TICK: 1968610: Log_common - OUT: GCR_SendToGui()
+TICK: 1968610: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968625: Log_common - OUT: GCR_SendToGui()
+TICK: 1968625: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x04CA,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x04CA
+, type=0
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968641: Log_common - OUT: GCR_SendToGui()
+TICK: 1968641: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968657: Log_common - OUT: GCR_SendToGui()
+TICK: 1968657: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968672: Log_common - OUT: GCR_SendToGui()
+TICK: 1968672: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968672: Log_common - OUT: GCR_SendToGui()
+TICK: 1968672: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968672: Log_common - OUT: GCR_SendToGui()
+TICK: 1968672: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04DF
+                         }, type=24
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x04DF,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04DF
+                         }, type=24
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968688: Log_common - OUT: GCR_SendToGui()
+TICK: 1968688: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968704: Log_common - OUT: GCR_SendToGui()
+TICK: 1968704: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 12
+, type=0
+TICK: 1968704: Log_common - OUT: GCR_SendToGui()
+TICK: 1968704: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968704: Log_common - OUT: GCR_SendToGui()
+TICK: 1968704: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968704: Log_common - OUT: GCR_SendToGui()
+TICK: 1968704: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x04DF,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968704: Log_common - OUT: GCR_SendToGui()
+TICK: 1968704: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968719: Log_common - OUT: GCR_SendToGui()
+TICK: 1968719: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090C0202
+                         }, type=24
+TICK: 1968719: Log_common - OUT: GCR_SendToGui()
+TICK: 1968719: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090C0202
+                         }, type=25
+TICK: 1968719: Log_common - OUT: GCR_SendToGui()
+TICK: 1968719: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968719: Log_common - OUT: GCR_SendToGui()
+TICK: 1968719: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968719: Log_common - OUT: GCR_SendToGui()
+TICK: 1968719: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968735: Log_common - OUT: GCR_SendToGui()
+TICK: 1968735: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968750: Log_common - OUT: GCR_SendToGui()
+TICK: 1968750: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x04DF,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968750: Log_common - OUT: GCR_SendToGui()
+TICK: 1968750: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x04DF
+, type=0
+TICK: 1968750: Log_common - OUT: GCR_SendToGui()
+TICK: 1968750: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968750: Log_common - OUT: GCR_SendToGui()
+TICK: 1968750: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968766: Log_common - OUT: GCR_SendToGui()
+TICK: 1968766: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968766: Log_common - OUT: GCR_SendToGui()
+TICK: 1968766: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968766: Log_common - OUT: GCR_SendToGui()
+TICK: 1968766: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968782: Log_common - OUT: GCR_SendToGui()
+TICK: 1968782: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x04F1,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968797: Log_common - OUT: GCR_SendToGui()
+TICK: 1968797: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04F1
+                         }, type=24
+TICK: 1968797: Log_common - OUT: GCR_SendToGui()
+TICK: 1968797: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968797: Log_common - OUT: GCR_SendToGui()
+TICK: 1968797: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x04F1
+                         }, type=24
+TICK: 1968797: Log_common - OUT: GCR_SendToGui()
+TICK: 1968797: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968797: Log_common - OUT: GCR_SendToGui()
+TICK: 1968797: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968813: Log_common - OUT: GCR_SendToGui()
+TICK: 1968813: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968813: Log_common - OUT: GCR_SendToGui()
+TICK: 1968813: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 13
+, type=0
+TICK: 1968813: Log_common - OUT: GCR_SendToGui()
+TICK: 1968813: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968813: Log_common - OUT: GCR_SendToGui()
+TICK: 1968813: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968813: Log_common - OUT: GCR_SendToGui()
+TICK: 1968813: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x04F1,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090D0202
+                         }, type=24
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090D0202
+                         }, type=25
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968829: Log_common - OUT: GCR_SendToGui()
+TICK: 1968829: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968844: Log_common - OUT: GCR_SendToGui()
+TICK: 1968844: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968844: Log_common - OUT: GCR_SendToGui()
+TICK: 1968844: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968844: Log_common - OUT: GCR_SendToGui()
+TICK: 1968844: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968844: Log_common - OUT: GCR_SendToGui()
+TICK: 1968844: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968860: Log_common - OUT: GCR_SendToGui()
+TICK: 1968860: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968860: Log_common - OUT: GCR_SendToGui()
+TICK: 1968860: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968860: Log_common - OUT: GCR_SendToGui()
+TICK: 1968860: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x04F1,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x04F1
+, type=0
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1968891: Log_common - OUT: GCR_SendToGui()
+TICK: 1968891: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1968907: Log_common - OUT: GCR_SendToGui()
+TICK: 1968907: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968907: Log_common - OUT: GCR_SendToGui()
+TICK: 1968907: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968907: Log_common - OUT: GCR_SendToGui()
+TICK: 1968907: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1968907: Log_common - OUT: GCR_SendToGui()
+TICK: 1968907: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1968907: Log_common - OUT: GCR_SendToGui()
+TICK: 1968907: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1968922: Log_common - OUT: GCR_SendToGui()
+TICK: 1968922: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x0506,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1968922: Log_common - OUT: GCR_SendToGui()
+TICK: 1968922: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x0506
+                         }, type=24
+TICK: 1968922: Log_common - OUT: GCR_SendToGui()
+TICK: 1968922: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1968922: Log_common - OUT: GCR_SendToGui()
+TICK: 1968922: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x0506
+                         }, type=24
+TICK: 1968922: Log_common - OUT: GCR_SendToGui()
+TICK: 1968922: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 14
+, type=0
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1968938: Log_common - OUT: GCR_SendToGui()
+TICK: 1968938: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x0506,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1968954: Log_common - OUT: GCR_SendToGui()
+TICK: 1968954: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1968954: Log_common - OUT: GCR_SendToGui()
+TICK: 1968954: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090E0202
+                         }, type=24
+TICK: 1968954: Log_common - OUT: GCR_SendToGui()
+TICK: 1968954: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090E0202
+                         }, type=25
+TICK: 1968954: Log_common - OUT: GCR_SendToGui()
+TICK: 1968954: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1968954: Log_common - OUT: GCR_SendToGui()
+TICK: 1968954: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1968969: Log_common - OUT: GCR_SendToGui()
+TICK: 1968969: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1968969: Log_common - OUT: GCR_SendToGui()
+TICK: 1968969: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1968969: Log_common - OUT: GCR_SendToGui()
+TICK: 1968969: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1968969: Log_common - OUT: GCR_SendToGui()
+TICK: 1968969: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1968985: Log_common - OUT: GCR_SendToGui()
+TICK: 1968985: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1968985: Log_common - OUT: GCR_SendToGui()
+TICK: 1968985: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1968985: Log_common - OUT: GCR_SendToGui()
+TICK: 1968985: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x0506,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x0506
+, type=0
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1969000: Log_common - OUT: GCR_SendToGui()
+TICK: 1969000: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }, type=24
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20100 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT connection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate a GATT connect request to the PTS.
+, type=21
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_CONNECT_IND{
+                           bdAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }, type=25
+TICK: 1969016: Log_common - OUT: GCR_SendToGui()
+TICK: 1969016: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }, type=24
+TICK: 1969032: Log_common - OUT: GCR_SendToGui()
+TICK: 1969032: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x051B
+                         }, type=24
+TICK: 1969032: Log_common - OUT: GCR_SendToGui()
+TICK: 1969032: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1969032: Log_common - OUT: GCR_SendToGui()
+TICK: 1969032: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x051B,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0x69D25539AA70,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }, type=25
+TICK: 1969032: Log_common - OUT: GCR_SendToGui()
+TICK: 1969032: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!GET_CONNECTION_HANDLE{
+                           addr=0x69D25539AA70,
+                           addr_type=0x01,
+                           conn_handle=0x051B
+                         }, type=24
+TICK: 1969047: Log_common - OUT: GCR_SendToGui()
+TICK: 1969047: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection established successfully.
+, type=0
+TICK: 1969047: Log_common - OUT: GCR_SendToGui()
+TICK: 1969047: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated connection.
+, type=6
+TICK: 1969047: Log_common - OUT: GCR_SendToGui()
+TICK: 1969047: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated connection.
+, type=0
+TICK: 1969047: Log_common - OUT: GCR_SendToGui()
+TICK: 1969047: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Current Encryption Key Size is 15
+, type=0
+TICK: 1969047: Log_common - OUT: GCR_SendToGui()
+TICK: 1969047: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Start Security.
+, type=0
+TICK: 1969063: Log_common - OUT: GCR_SendToGui()
+TICK: 1969063: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_108 (MMI_Style_Ok_Cancel2=0x00011141): Please configure the IUT into LE Security and start pairing process.
+, type=21
+TICK: 1969063: Log_common - OUT: GCR_SendToGui()
+TICK: 1969063: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x051B,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }, type=25
+TICK: 1969063: Log_common - OUT: GCR_SendToGui()
+TICK: 1969063: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=0104000D100303
+                         }, type=25
+TICK: 1969079: Log_common - OUT: GCR_SendToGui()
+TICK: 1969079: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=020400090F0202
+                         }, type=24
+TICK: 1969079: Log_common - OUT: GCR_SendToGui()
+TICK: 1969079: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=020400090F0202
+                         }, type=25
+TICK: 1969079: Log_common - OUT: GCR_SendToGui()
+TICK: 1969079: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0x69D25539AA70,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=2,
+                           data=0506
+                         }, type=25
+TICK: 1969079: Log_common - OUT: GCR_SendToGui()
+TICK: 1969079: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Legacy IRK: 4338E0392714DD6C18BCFBFC5FD4F06C
+, type=0
+TICK: 1969079: Log_common - OUT: GCR_SendToGui()
+TICK: 1969079: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Pairing failed message received.
+, type=0
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Security Failed. result = 6
+, type=0
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=Secure connection failed correctly
+, type=6
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Secure connection failed correctly
+, type=0
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=User Action Required:    , msg=MMI_20115 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a GATT disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test (IUT) can initiate GATT disconnect request to PTS.
+, type=21
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }, type=25
+TICK: 1969094: Log_common - OUT: GCR_SendToGui()
+TICK: 1969094: Log_common - IN: GCR_SendToGui - descr=Preliminary Verdict:     , msg=PASS
+, type=6
+TICK: 1969110: Log_common - OUT: GCR_SendToGui()
+TICK: 1969110: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x051B,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }, type=25
+TICK: 1969110: Log_common - OUT: GCR_SendToGui()
+TICK: 1969110: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Received HCI disconnection event. Handle = 0x051B
+, type=0
+TICK: 1969110: Log_common - OUT: GCR_SendToGui()
+TICK: 1969110: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=Connection terminated successfully.
+, type=0
+TICK: 1969110: Log_common - OUT: GCR_SendToGui()
+TICK: 1969110: Log_common - IN: GCR_SendToGui - descr=Pass:                    , msg=IUT successfully initiated disconnection.
+, type=6
+TICK: 1969110: Log_common - OUT: GCR_SendToGui()
+TICK: 1969110: Log_common - IN: GCR_SendToGui - descr=Verdict Description:     , msg=IUT successfully initiated disconnection.
+, type=0
+TICK: 1969125: Log_common - OUT: GCR_SendToGui()
+TICK: 1969125: Log_common - IN: GCR_SendToGui - descr=Send Event               , msg=HCI!HCI_RESET, type=24
+TICK: 1969125: Log_common - OUT: GCR_SendToGui()
+TICK: 1969125: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_RESET_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1969125: Log_common - OUT: GCR_SendToGui()
+TICK: 1969125: Log_common - IN: GCR_SendToGui - descr=Receive Event            , msg=HCI?HCI_RESET_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }, type=25
+TICK: 1969141: Log_common - OUT: GCR_SendToGui()
+TICK: 1969141: Log_common - IN: GCR_SendToGui - descr=Final Verdict:           , msg=PASS
+, type=5
+TICK: 1969141: Log_common - OUT: GCR_SendToGui()
+TICK: 1969141: Log_common - IN: GCR_SendToGui - descr=Encrypted Verdict:       , msg=A1#ZWY4MzQ5MDg3MmQwNTIxOGQzMzQ5YjY2ODA5M2MzNjQ5ZDY4NmY0Yjc2MzIzM2VkNTUyNTFhNGU4Mjg1MjI0NA==#QJIpl4aAunUCYqqer1p7IszAYk5D2boz46H9vdBSYeuNeuNnURQDU0dlyuY+cF1l
+, type=5
+TICK: 1969141: Log_common - OUT: GCR_SendToGui()
+TICK: 1969141: Log_common - IN: GCR_SendToGui - descr=Test Case Ended:         , msg=GAP/SEC/SEM/BI-23-C
+, type=2
+TICK: 1969141: Log_common - OUT: GCR_SendToGui()
+TICK: 1969141: Log_common - IN: GCR_SendFinalVerdict - verdict=PASS

@@ -1,8 +1,8 @@
 # AutoPTS report
 
-    Start time: 2026_12_04_19_08_35
+    Start time: 2026_12_11_19_08_36
 
-    End time: 2026_12_04_23_22_55
+    End time: 2026_12_11_23_18_37
 
     PTS version: 8.15.0.3
 
@@ -10,11 +10,11 @@
 |  Suite  | Total | Pass | Fail | Pass Rate|
 |---------|-------|------|------|----------|
 |GAP      |159    |156   |3     |  98.11 % |
-|GATT     |160    |157   |3     |  98.12 % |
+|GATT     |160    |158   |2     |  98.75 % |
 |L2CAP    |100    |100   |0     | 100.00 % |
 |SM       |69     |69    |0     | 100.00 % |
-|Total    |488    |482   |6     |  98.77 % |
+|Total    |488    |483   |5     |  98.98 % |
 
     Repositories:
 
-	zephyr: 5f4d3f634aaa90ad54f2f53be2f8789acfed3b00 [v4.5.0-6540-g5f4d3f634aa]
+	zephyr: c164ce434e159202f36eccb3dacf4f0a48eb328f [v4.5.0-7722-gc164ce434e1]
