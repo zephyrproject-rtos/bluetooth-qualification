@@ -1,0 +1,1869 @@
+2026-12-25 22:33:59,661 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:33:59,661 LT1-thread root DEBUG client.py                 1173  _run_test_case            : Starting TestCase _run_test_case SM SM/CEN/PIS/BV-02-C
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               723   pre_run                   : pre_run SM SM/CEN/PIS/BV-02-C
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               725   pre_run                   : About to run test case SM SM/CEN/PIS/BV-02-C with commands:
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 0) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<bound method ZTestCase._test_case_start of <autopts.ptsprojects.zephyr.ztestcase.ZTestCase object at 0x78b911ecd820>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=0 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 1) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function core_reg_svc_gap at 0x78b916de34c0> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 2) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<bound method Stack.gap_init of <autopts.ptsprojects.stack.stack.Stack object at 0x78b91433d6a0>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=(b'Tester_F6B11A',) kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 3) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function gap_read_controller_info at 0x78b916522340> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 4) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b912001940> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 5) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b911fe5760> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 6) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b911fe5800> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 7) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function set_pts_addr at 0x78b916de3060> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=19 args=('DF:A9:FF:F6:B1:1A', 0) kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 8) class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function gap_set_io_capability at 0x78b916521800> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=0 args=(0,) kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               727   pre_run                   : 9) class=<class 'autopts.ptsprojects.testcase.TestFuncCleanUp'>, func=<bound method ZTestCase._test_case_cleanup of <autopts.ptsprojects.zephyr.ztestcase.ZTestCase object at 0x78b911ecd820>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=0 args=() kwds={}
+2026-12-25 22:33:59,662 LT1-thread root DEBUG testcase.py               734   pre_run                   : pre_run, run pre test case script
+2026-12-25 22:33:59,663 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<bound method ZTestCase._test_case_start of <autopts.ptsprojects.zephyr.ztestcase.ZTestCase object at 0x78b911ecd820>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=1 args=() kwds={}
+2026-12-25 22:33:59,663 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:33:59,663 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:33:59,663 LT1-thread root DEBUG iutctl.py                 179   start                     : <class 'autopts.ptsprojects.iutctl.IutCtl'>.start
+2026-12-25 22:33:59,663 LT1-thread root DEBUG rtt.py                    251   start                     : <class 'autopts.rtt.BTMON'>.start
+2026-12-25 22:33:59,668 LT1-thread root DEBUG iutctl.py                 294   _start_native_mode        : Starting native process: /home/codecoup/workspace/zephyrproject/zephyr/tests/bluetooth/tester/build/zephyr/zephyr.exe --bt-dev=hci1 --seed=22137 --attach_uart_cmd="socat %s,rawer,b1000000, UNIX-CONNECT:/tmp/bt-stack-tester1057789983 &"
+2026-12-25 22:33:59,668 LT1-thread root DEBUG native.py                 35    start                     : Starting native process: /home/codecoup/workspace/zephyrproject/zephyr/tests/bluetooth/tester/build/zephyr/zephyr.exe --bt-dev=hci1 --seed=22137 --attach_uart_cmd="socat %s,rawer,b1000000, UNIX-CONNECT:/tmp/bt-stack-tester1057789983 &"
+2026-12-25 22:33:59,669 LT1-thread root DEBUG iutctl_common.py          490   accept                    : 
+2026-12-25 22:33:59,677 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          257   _rx_task                  : BTPWorkerThread-1564 (_rx_task) started
+2026-12-25 22:33:59,678 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: None->iut0
+2026-12-25 22:33:59,678 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:33:59,679 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x00, op=0x80, ctrl_index=0xff, data_len=0x00) bytearray(b'\x00\x80\xff\x00\x00')
+2026-12-25 22:33:59,679 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {''}, bytearray(b'')
+2026-12-25 22:33:59,679 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=0, op=128, ctrl_index=255, data_len=0) (b'',)
+2026-12-25 22:33:59,679 BTPWorkerThread-1564 (_rx_task) root DEBUG core.py                   23    core_iut_ready_ev         : 
+2026-12-25 22:33:59,778 LT1-thread root DEBUG iutctl.py                 367   wait_iut_ready_event      : IUT ready event received OK
+2026-12-25 22:33:59,778 LT1-thread root DEBUG btp.py                    51    read_supp_svcs            : 
+2026-12-25 22:33:59,779 LT1-thread root DEBUG iutctl_common.py          168   send                      : 0 2 255 ''
+2026-12-25 22:33:59,779 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '0002ff0000'
+2026-12-25 22:33:59,779 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:33:59,783 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:33:59,783 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:33:59,783 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x00, op=0x02, ctrl_index=0xff, data_len=0x05) bytearray(b'\x00\x02\xff\x05\x00')
+2026-12-25 22:33:59,784 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'0f 00 00 20 00'}, bytearray(b'\x0f\x00\x00 \x00')
+2026-12-25 22:33:59,784 LT1-thread root DEBUG btp.py                    62    read_supp_svcs            : received Header(svc_id=0, op=2, ctrl_index=255, data_len=5) (b'\x0f\x00\x00 \x00',)
+2026-12-25 22:33:59,784 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:33:59,784 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function core_reg_svc_gap at 0x78b916de34c0> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=() kwds={}
+2026-12-25 22:33:59,784 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:33:59,784 LT1-thread root DEBUG btp.py                    117   core_reg_svc_univ         : core_reg_svc_univ: gap_reg (GAP)
+2026-12-25 22:33:59,785 LT1-thread root DEBUG iutctl_common.py          168   send                      : 0 3 255 '1'
+2026-12-25 22:33:59,785 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '0003ff010001'
+2026-12-25 22:33:59,785 LT1-thread root DEBUG btp.py                    622   core_reg_svc_rsp_succ     : 
+2026-12-25 22:33:59,785 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:00,174 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:00,175 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x00, op=0x03, ctrl_index=0xff, data_len=0x00) bytearray(b'\x00\x03\xff\x00\x00')
+2026-12-25 22:34:00,175 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {''}, bytearray(b'')
+2026-12-25 22:34:00,175 LT1-thread root DEBUG btp.py                    633   core_reg_svc_rsp_succ     : received Header(svc_id=0, op=3, ctrl_index=255, data_len=0) (b'',)
+2026-12-25 22:34:00,176 LT1-thread root DEBUG btp.py                    634   core_reg_svc_rsp_succ     : expected ((0, 3, 255, 0), (b'',))
+2026-12-25 22:34:00,176 LT1-thread root DEBUG btp.py                    639   core_reg_svc_rsp_succ     : response is valid
+2026-12-25 22:34:00,176 LT1-thread root DEBUG btp.py                    642   core_reg_svc_rsp_succ     : Reading supported commands for service: GAP
+2026-12-25 22:34:00,176 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 1 255 ''
+2026-12-25 22:34:00,177 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '0101ff0000'
+2026-12-25 22:34:00,177 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:00,220 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:00,220 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 7 bytes
+2026-12-25 22:34:00,221 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x01, ctrl_index=0xff, data_len=0x07) bytearray(b'\x01\x01\xff\x07\x00')
+2026-12-25 22:34:00,221 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'6e ff 7f 1f fe ff 0e'}, bytearray(b'n\xff\x7f\x1f\xfe\xff\x0e')
+2026-12-25 22:34:00,221 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<bound method Stack.gap_init of <autopts.ptsprojects.stack.stack.Stack object at 0x78b91433d6a0>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=(b'Tester_F6B11A',) kwds={}
+2026-12-25 22:34:00,221 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(b'Tester_F6B11A',), kwds={}
+2026-12-25 22:34:00,221 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function gap_read_controller_info at 0x78b916522340> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=() kwds={}
+2026-12-25 22:34:00,221 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:34:00,221 LT1-thread root DEBUG gap.py                    1158  gap_read_controller_info  : 
+2026-12-25 22:34:00,222 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 3 0 ''
+2026-12-25 22:34:00,222 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '0103000000'
+2026-12-25 22:34:00,222 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:00,223 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:00,223 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 209 bytes
+2026-12-25 22:34:00,223 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 46 bytes
+2026-12-25 22:34:00,223 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 22 bytes
+2026-12-25 22:34:00,223 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x03, ctrl_index=0x00, data_len=0x115) bytearray(b'\x01\x03\x00\x15\x01')
+2026-12-25 22:34:00,224 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'b2 4f 6c d1 f5 e0 13 06 02 00 13 82 00 00 00 00 00 62 74 70 5f 74 65 73 74 65 72 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00'}, bytearray(b'\xb2Ol\xd1\xf5\xe0\x13\x06\x02\x00\x13\x82\x00\x00\x00\x00\x00btp_tester\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+2026-12-25 22:34:00,224 LT1-thread root DEBUG gap.py                    1165  gap_read_controller_info  : received Header(svc_id=1, op=3, ctrl_index=0, data_len=277) (b'\xb2Ol\xd1\xf5\xe0\x13\x06\x02\x00\x13\x82\x00\x00\x00\x00\x00btp_tester\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00',)
+2026-12-25 22:34:00,224 LT1-thread root DEBUG gap.py                    1186  gap_read_controller_info  : IUT address 'e0f5d16c4fb2' 'random'
+2026-12-25 22:34:00,224 LT1-thread root DEBUG gap.py                    592   __gap_current_settings_update : 33299
+2026-12-25 22:34:00,224 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b912001940> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=() kwds={}
+2026-12-25 22:34:00,224 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:34:00,230 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b911fe5760> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=() kwds={}
+2026-12-25 22:34:00,230 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:34:00,234 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function test_cases.<locals>.<lambda> at 0x78b911fe5800> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=() kwds={}
+2026-12-25 22:34:00,234 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:34:00,237 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function set_pts_addr at 0x78b916de3060> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=20 args=('DF:A9:FF:F6:B1:1A', 0) kwds={}
+2026-12-25 22:34:00,238 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=('DF:A9:FF:F6:B1:1A', 0), kwds={}
+2026-12-25 22:34:00,238 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFunc'>, func=<function gap_set_io_capability at 0x78b916521800> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=1 args=(0,) kwds={}
+2026-12-25 22:34:00,238 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(0,), kwds={}
+2026-12-25 22:34:00,238 LT1-thread root DEBUG gap.py                    856   gap_set_io_capability     : 0
+2026-12-25 22:34:00,238 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 16 0 '\x00'
+2026-12-25 22:34:00,238 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '011000010000'
+2026-12-25 22:34:00,238 LT1-thread root DEBUG gap.py                    1224  gap_command_rsp_succ      : 
+2026-12-25 22:34:00,238 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:00,243 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:00,243 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x10, ctrl_index=0x00, data_len=0x00) bytearray(b'\x01\x10\x00\x00\x00')
+2026-12-25 22:34:00,243 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {''}, bytearray(b'')
+2026-12-25 22:34:00,243 LT1-thread root DEBUG gap.py                    1229  gap_command_rsp_succ      : received Header(svc_id=1, op=16, ctrl_index=0, data_len=0) (b'',)
+2026-12-25 22:34:00,245 LT1-thread root DEBUG client.py                 339   get_result                : ClientCallback.get_result run_test_case
+2026-12-25 22:34:01,809 LT1-callback ClientCallback.on_implicit_send INFO client.py                 286   on_implicit_send          : 
+    ********************
+    BEGIN OnImplicitSend:
+    project_name: SM
+    wid: 100
+    test_case_name: SM/CEN/PIS/BV-02-C
+    description: Initiate an connection from the IUT to the PTS.
+    style: MMI_Style_Ok_Cancel2 0x11141
+2026-12-25 22:34:01,809 LT1-callback ClientCallback.on_implicit_send INFO client.py                 299   on_implicit_send          : Calling test cases on_implicit_send
+2026-12-25 22:34:01,809 LT1-callback ClientCallback.on_implicit_send INFO client.py                 312   on_implicit_send          : 
+    on_implicit_send returned response: WAIT
+    END OnImplicitSend
+    ********************
+2026-12-25 22:34:02,245 LT1-thread root DEBUG testcase.py               675   run_wid                   : SM SM/CEN/PIS/BV-02-C on_implicit_send
+2026-12-25 22:34:02,246 LT1-thread root DEBUG common_wid.py             108   handler                   : 'zephyr'.'sm' handler, wid=100, tc='SM/CEN/PIS/BV-02-C'
+2026-12-25 22:34:02,246 LT1-thread root DEBUG gap.py                    759   gap_connect               : None None
+2026-12-25 22:34:02,246 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 14 0 "bytearray(b'\\x00\\x1a\\xb1\\xf6\\xff\\xa9\\xdf\\x00')"
+2026-12-25 22:34:02,246 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '010e000800001ab1f6ffa9df00'
+2026-12-25 22:34:02,246 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:02,273 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:02,274 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x0e, ctrl_index=0x00, data_len=0x00) bytearray(b'\x01\x0e\x00\x00\x00')
+2026-12-25 22:34:02,274 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {''}, bytearray(b'')
+2026-12-25 22:34:02,353 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:02,353 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 13 bytes
+2026-12-25 22:34:02,353 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x82, ctrl_index=0x00, data_len=0x0d) bytearray(b'\x01\x82\x00\r\x00')
+2026-12-25 22:34:02,353 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'00 1a b1 f6 ff a9 df 28 00 00 00 90 01'}, bytearray(b'\x00\x1a\xb1\xf6\xff\xa9\xdf(\x00\x00\x00\x90\x01')
+2026-12-25 22:34:02,353 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=1, op=130, ctrl_index=0, data_len=13) (b'\x00\x1a\xb1\xf6\xff\xa9\xdf(\x00\x00\x00\x90\x01',)
+2026-12-25 22:34:02,354 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    213   gap_connected_ev_         : b'\x00\x1a\xb1\xf6\xff\xa9\xdf(\x00\x00\x00\x90\x01'
+2026-12-25 22:34:02,376 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:34:02,376 LT1-thread root DEBUG testcase.py               718   run_wid                   : Sending response 'OK' to wid 100 test case SM/CEN/PIS/BV-02-C
+2026-12-25 22:34:02,378 LT1-thread root DEBUG client.py                 339   get_result                : ClientCallback.get_result run_test_case
+2026-12-25 22:34:02,379 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_IMPLICIT_SEND PTS ControlServer  SM/CEN/PIS/BV-02-C Server: SUCCESS with response=OK
+2026-12-25 22:34:02,793 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 11 bytes
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x84, ctrl_index=0x00, data_len=0x0b) bytearray(b'\x01\x84\x00\x0b\x00')
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'00 1a b1 f6 ff a9 df 93 e3 01 00'}, bytearray(b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x93\xe3\x01\x00')
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=1, op=132, ctrl_index=0, data_len=11) (b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x93\xe3\x01\x00',)
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    236   gap_passkey_disp_ev_      : b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x93\xe3\x01\x00'
+2026-12-25 22:34:02,794 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    247   gap_passkey_disp_ev_      : passkey = '123795'
+2026-12-25 22:34:02,843 LT1-callback ClientCallback.on_implicit_send INFO client.py                 286   on_implicit_send          : 
+    ********************
+    BEGIN OnImplicitSend:
+    project_name: SM
+    wid: 104
+    test_case_name: SM/CEN/PIS/BV-02-C
+    description: Please enter 6 digit passkey code.
+    style: MMI_Style_Edit1 0x12040
+2026-12-25 22:34:02,844 LT1-callback ClientCallback.on_implicit_send INFO client.py                 299   on_implicit_send          : Calling test cases on_implicit_send
+2026-12-25 22:34:02,844 LT1-callback ClientCallback.on_implicit_send INFO client.py                 312   on_implicit_send          : 
+    on_implicit_send returned response: WAIT
+    END OnImplicitSend
+    ********************
+2026-12-25 22:34:03,378 LT1-thread root DEBUG testcase.py               675   run_wid                   : SM SM/CEN/PIS/BV-02-C on_implicit_send
+2026-12-25 22:34:03,378 LT1-thread root DEBUG common_wid.py             108   handler                   : 'zephyr'.'sm' handler, wid=104, tc='SM/CEN/PIS/BV-02-C'
+2026-12-25 22:34:03,379 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:34:03,379 LT1-thread root DEBUG testcase.py               718   run_wid                   : Sending response '123795' to wid 104 test case SM/CEN/PIS/BV-02-C
+2026-12-25 22:34:03,381 LT1-thread root DEBUG client.py                 339   get_result                : ClientCallback.get_result run_test_case
+2026-12-25 22:34:03,383 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_IMPLICIT_SEND PTS ControlServer  SM/CEN/PIS/BV-02-C Server: SUCCESS with response=123795
+2026-12-25 22:34:11,695 LT1-callback ClientCallback.on_implicit_send INFO client.py                 286   on_implicit_send          : 
+    ********************
+    BEGIN OnImplicitSend:
+    project_name: SM
+    wid: 102
+    test_case_name: SM/CEN/PIS/BV-02-C
+    description: Please initiate a disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test(IUT) can initiate a disconnect request to PTS.
+    style: MMI_Style_Ok_Cancel2 0x11141
+2026-12-25 22:34:11,695 LT1-callback ClientCallback.on_implicit_send INFO client.py                 299   on_implicit_send          : Calling test cases on_implicit_send
+2026-12-25 22:34:11,695 LT1-callback ClientCallback.on_implicit_send INFO client.py                 312   on_implicit_send          : 
+    on_implicit_send returned response: WAIT
+    END OnImplicitSend
+    ********************
+2026-12-25 22:34:11,803 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:11,804 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 9 bytes
+2026-12-25 22:34:11,805 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x91, ctrl_index=0x00, data_len=0x09) bytearray(b'\x01\x91\x00\t\x00')
+2026-12-25 22:34:11,805 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'00 1a b1 f6 ff a9 df 01 10'}, bytearray(b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x01\x10')
+2026-12-25 22:34:11,806 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=1, op=145, ctrl_index=0, data_len=9) (b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x01\x10',)
+2026-12-25 22:34:11,806 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    490   gap_encryption_change_ev_ : 
+2026-12-25 22:34:11,806 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    492   gap_encryption_change_ev_ : enc change received b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x01\x10'
+2026-12-25 22:34:11,806 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    501   gap_encryption_change_ev_ : received (0, 'dfa9fff6b11a', 1, 16)
+2026-12-25 22:34:11,807 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:11,807 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 8 bytes
+2026-12-25 22:34:11,807 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x89, ctrl_index=0x00, data_len=0x08) bytearray(b'\x01\x89\x00\x08\x00')
+2026-12-25 22:34:11,808 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'00 1a b1 f6 ff a9 df 04'}, bytearray(b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x04')
+2026-12-25 22:34:11,809 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=1, op=137, ctrl_index=0, data_len=8) (b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x04',)
+2026-12-25 22:34:11,809 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    298   gap_sec_level_changed_ev_ : 
+2026-12-25 22:34:11,809 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    300   gap_sec_level_changed_ev_ : received b'\x00\x1a\xb1\xf6\xff\xa9\xdf\x04'
+2026-12-25 22:34:11,809 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    311   gap_sec_level_changed_ev_ : received (0, 'dfa9fff6b11a', 4)
+2026-12-25 22:34:12,385 LT1-thread root DEBUG testcase.py               675   run_wid                   : SM SM/CEN/PIS/BV-02-C on_implicit_send
+2026-12-25 22:34:12,385 LT1-thread root DEBUG common_wid.py             108   handler                   : 'zephyr'.'sm' handler, wid=102, tc='SM/CEN/PIS/BV-02-C'
+2026-12-25 22:34:12,385 LT1-thread root DEBUG gap.py                    831   gap_disconnect            : None None
+2026-12-25 22:34:12,386 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 15 0 "bytearray(b'\\x00\\x1a\\xb1\\xf6\\xff\\xa9\\xdf')"
+2026-12-25 22:34:12,386 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '010f000700001ab1f6ffa9df'
+2026-12-25 22:34:12,387 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:12,393 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:12,394 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x0f, ctrl_index=0x00, data_len=0x00) bytearray(b'\x01\x0f\x00\x00\x00')
+2026-12-25 22:34:12,395 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {''}, bytearray(b'')
+2026-12-25 22:34:12,493 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:12,494 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 7 bytes
+2026-12-25 22:34:12,494 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x83, ctrl_index=0x00, data_len=0x07) bytearray(b'\x01\x83\x00\x07\x00')
+2026-12-25 22:34:12,494 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'00 1a b1 f6 ff a9 df'}, bytearray(b'\x00\x1a\xb1\xf6\xff\xa9\xdf')
+2026-12-25 22:34:12,494 BTPWorkerThread-1564 (_rx_task) root DEBUG btp.py                    704   event_handler             : Header(svc_id=1, op=131, ctrl_index=0, data_len=7) (b'\x00\x1a\xb1\xf6\xff\xa9\xdf',)
+2026-12-25 22:34:12,494 BTPWorkerThread-1564 (_rx_task) root DEBUG gap.py                    226   gap_disconnected_ev_      : b'\x00\x1a\xb1\xf6\xff\xa9\xdf'
+2026-12-25 22:34:12,496 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:34:12,496 LT1-thread root DEBUG testcase.py               718   run_wid                   : Sending response 'OK' to wid 102 test case SM/CEN/PIS/BV-02-C
+2026-12-25 22:34:12,498 LT1-thread root DEBUG client.py                 339   get_result                : ClientCallback.get_result run_test_case
+2026-12-25 22:34:12,500 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_IMPLICIT_SEND PTS ControlServer  SM/CEN/PIS/BV-02-C Server: SUCCESS with response=OK
+2026-12-25 22:34:16,163 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Message                  Message 
+
++62 ms
+ SM/CEN/PIS/BV-02-C 
+2026-12-25 22:34:16,167 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Initialize Test Case 
+
++62 ms
+ SM/CEN/PIS/BV-02-C Build date: Oct 30 2026, 14:58:09
+
+2026-12-25 22:34:16,196 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_START_TEST Start Test Case 
+
++62 ms
+ SM/CEN/PIS/BV-02-C SM/CEN/PIS/BV-02-C
+
+2026-12-25 22:34:16,206 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1093 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_RESET
+2026-12-25 22:34:16,210 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_RESET_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,213 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1109 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,216 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_READ_LOCAL_VERSION_INFORMATION
+2026-12-25 22:34:16,219 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_READ_LOCAL_VERSION_INFORMATION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           hciVersion=0x11,
+                           hciRevision=0x3039,
+                           lmpVersion=0x11,
+                           manufacturerName=0x0059,
+                           lmpSubversion=0x3039
+                         }
+2026-12-25 22:34:16,223 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1109 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,226 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_EVENT_MASK{
+                           leEventMask=0x005FFCFE7F8FFFFF
+                         }
+2026-12-25 22:34:16,229 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_EVENT_MASK_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,232 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1109 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_SET_EVENT_MASK{
+                           eventMask=0x3FFFFFFFFFFFFFFF
+                         }
+2026-12-25 22:34:16,235 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1125 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_SET_EVENT_MASK_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,238 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1125 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,242 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1125 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_READ_LOCAL_SUPPORTED_FEATURES
+2026-12-25 22:34:16,246 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1125 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_READ_LOCAL_SUPPORTED_FEATURES_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           lmpFeatures=0x0000006000000000
+                         }
+2026-12-25 22:34:16,250 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1125 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,253 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1125 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_READ_LOCAL_SUPPORTED_COMMANDS
+2026-12-25 22:34:16,256 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1140 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_READ_LOCAL_SUPPORTED_COMMANDS_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           supported_commands=0x00000000000000000000000000000CE21FE7419FFFFFE3E01FFFFFFFFE79C0300000077FFFFFF782180400E0000000C02228000C00E400000C00C00000800020
+                         }
+2026-12-25 22:34:16,277 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1140 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,280 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1140 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_READ_BD_ADDR
+2026-12-25 22:34:16,282 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1140 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_READ_BD_ADDR_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           bdAddress=0xDFA9FFF6B11A
+                         }
+2026-12-25 22:34:16,286 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1140 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,288 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1140 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_LOCAL_SUPPORTED_FEATURES
+2026-12-25 22:34:16,291 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1156 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_READ_LOCAL_SUPPORTED_FEATURES_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           leFeatures=0x80015936F70079FD
+                         }
+2026-12-25 22:34:16,294 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1156 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_READ_ALL_LOCAL_SUPPORTED_FEATURES
+2026-12-25 22:34:16,297 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_READ_ALL_LOCAL_SUPPORTED_FEATURE_COMPLETE_EVENT{
+                             status=0x00
+2026-12-25 22:34:16,300 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1172 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,308 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1172 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,312 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_EVENT_MASK{
+                           leEventMask=0x005FFCFE7F8FFFFF
+                         }
+2026-12-25 22:34:16,316 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_EVENT_MASK_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,319 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_SET_EVENT_MASK{
+                           eventMask=0x3FFFFFFFFFFFFFFF
+                         }
+2026-12-25 22:34:16,323 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_SET_EVENT_MASK_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,326 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1172 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,328 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1172 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_HOST_FEATURE{
+                           bit_number=0x20,
+                           bit_value=0x01
+                         }
+2026-12-25 22:34:16,331 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_HOST_FEATURE_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,334 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1187 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,337 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_HOST_FEATURE{
+                           bit_number=0x26,
+                           bit_value=0x01
+                         }
+2026-12-25 22:34:16,339 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_HOST_FEATURE_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,342 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1187 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,345 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_HOST_FEATURE{
+                           bit_number=0x2F,
+                           bit_value=0x01
+                         }
+2026-12-25 22:34:16,348 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_HOST_FEATURE_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,351 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1187 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,354 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_READ_BUFFER_V2
+2026-12-25 22:34:16,356 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1187 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_READ_RESOLVING_LIST_SIZE
+2026-12-25 22:34:16,359 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_READ_BUFFER_SIZE_V2_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           HC_LE_Data_Packet_Length=0x00FB,
+                           HC_Total_Num_LE_Data_Packets=0x03,
+                           HC_LE_ISO_Packet_Length=0x05E4,
+                           HC_Total_Num_LE_ISO_Packets=0x03
+                         }
+2026-12-25 22:34:16,362 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_READ_RESOLVING_LIST_SIZE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           res_list_size=0x08
+                         }
+2026-12-25 22:34:16,365 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1203 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_ADD_DEVICE_TO_FILTER_ACCEPT_LIST{
+                           addressType=HCI_LE_PUBLIC_DEVICE_ADDRESS,
+                           address=0xE0F5D16C4FB2
+                         }
+2026-12-25 22:34:16,368 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_ADD_DEVICE_TO_FILTER_ACCEPT_LIST_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,375 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1203 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_ADD_DEVICE_TO_FILTER_ACCEPT_LIST{
+                           addressType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           address=0xE0F5D16C4FB2
+                         }
+2026-12-25 22:34:16,378 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_ADD_DEVICE_TO_FILTER_ACCEPT_LIST_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,381 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1218 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,384 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_ADVERTISING_PARAMETERS{
+                           advertisingIntervalMin=0x00A0,
+                           advertisingIntervalMax=0x00C0,
+                           advertisingType=HCI_LE_CONNECTABLE_UNDIRECTED_ADVERTISING,
+                           ownAddressType=HCI_LE_PUBLIC_DEVICE_ADDRESS,
+                           directAddressType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           directAddress=0xE0F5D16C4FB2,
+                           advertisingChannelMap=0x07,
+                           advertisingFilterPolicy=HCI_LE_ALLOW_REQ_SCAN_ANY_CONNECT_ANY
+                         }
+2026-12-25 22:34:16,387 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_ADVERTISING_PARAMETERS_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,389 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1218 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,392 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_ADVERTISING_DATA{
+                           advertisingDataLength=0x14,
+                           advertisingData=0x020102030200180C095054532D534D2D31414231
+                         }
+2026-12-25 22:34:16,395 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_ADVERTISING_DATA_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,398 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1218 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,401 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1218 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_SCAN_RESPONSE_DATA{
+                           scanResponseDataLength=0x04,
+                           scanResponseData=0x03190000
+                         }
+2026-12-25 22:34:16,404 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1234 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_SCAN_RESPONSE_DATA_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,406 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1234 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,409 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1265 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_SET_ADVERTISE_ENABLE{
+                           advertisingEnable=HCI_LE_ADVERTISING_ENABLE
+                         }
+2026-12-25 22:34:16,413 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1265 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_SET_ADVERTISE_ENABLE_COMMAND_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:16,416 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1265 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,419 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1265 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,422 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE User Action Required 
+
++1265 ms
+ SM/CEN/PIS/BV-02-C MMI_100 (MMI_Style_Ok_Cancel2=0x00011141): Initiate an connection from the IUT to the PTS.
+
+2026-12-25 22:34:16,424 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            ATT?ATT_CONNECT_IND{
+                           bdAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           lcid=0x1205,
+                           status=0x0000
+                         }
+2026-12-25 22:34:16,427 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_ENHANCED_CONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle=0x06FB,
+                           role=0x01,
+                           peerAddrType=0x01,
+                           peer_addr=0xE0F5D16C4FB2,
+                           local_rpa=0x000000000000,
+                           peer_rpa=0x000000000000,
+                           conn_interval=0x0028,
+                           conn_latency=0x0000,
+                           conn_timeout=0x0190,
+                           central_clock_accuracy=0x05
+                         }
+2026-12-25 22:34:16,431 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!GET_CONNECTION_HANDLE{
+                           addr=0xE0F5D16C4FB2,
+                           addr_type=0x01,
+                           conn_handle=0xFFFF
+                         }
+2026-12-25 22:34:16,434 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!GET_CONNECTION_HANDLE{
+                           addr=0xE0F5D16C4FB2,
+                           addr_type=0x01,
+                           conn_handle=0x06FB
+                         }
+2026-12-25 22:34:16,437 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++1797 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:16,445 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!GET_CONNECTION_HANDLE{
+                           addr=0xE0F5D16C4FB2,
+                           addr_type=0x01,
+                           conn_handle=0x06FB
+                         }
+2026-12-25 22:34:16,509 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Connection established successfully.
+
+2026-12-25 22:34:16,512 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Pass 
+
++1797 ms
+ SM/CEN/PIS/BV-02-C IUT successfully initiated connection.
+
+2026-12-25 22:34:16,515 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++1797 ms
+ SM/CEN/PIS/BV-02-C IUT successfully initiated connection.
+
+2026-12-25 22:34:16,518 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0002,
+                           Data=0B0C
+                         }
+2026-12-25 22:34:16,522 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=2,
+                           data=0B0C
+                         }
+2026-12-25 22:34:16,526 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=7,
+                           data=01000009100103
+                         }
+2026-12-25 22:34:16,529 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++1953 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0007,
+                           Data=0204000C100000
+                         }
+2026-12-25 22:34:16,532 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++1953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=7,
+                           data=0204000C100000
+                         }
+2026-12-25 22:34:16,536 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=65,
+                           data=0CCE1CA65648247207FA47DBF97A328B8B8B0B766A25C07D6A92AD74165725AA07DBBC81ABD6C968DBD90A6A5F53A5FDF37CC7436A93FF91498956C38F09CDDA36
+                         }
+2026-12-25 22:34:16,539 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++2203 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0041,
+                           Data=0CD6D4CE75EE05E49839E18FEF2B14AC15D65602FB2599964E532B4654110505CD13102A779CBDB5CB70F5D3963C65B17F2AB397E02B35AAC96E317DBE91CA2CBD
+                         }
+2026-12-25 22:34:16,543 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=65,
+                           data=0CD6D4CE75EE05E49839E18FEF2B14AC15D65602FB2599964E532B4654110505CD13102A779CBDB5CB70F5D3963C65B17F2AB397E02B35AAC96E317DBE91CA2CBD
+                         }
+2026-12-25 22:34:16,546 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE User Action Required 
+
++2297 ms
+ SM/CEN/PIS/BV-02-C MMI_104 (MMI_Style_Edit1=0x00012040): Please enter 6 digit passkey code.
+
+2026-12-25 22:34:16,549 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2297 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03331D9F06DC1DAF017304936F6CBED605
+                         }
+2026-12-25 22:34:16,552 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2406 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_PHY_UPDATE_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           conn_handle0x06FB,
+                           tx_phy=0x02,
+                           rx_phy=0x02
+                         }
+2026-12-25 22:34:16,555 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++2843 ms
+ SM/CEN/PIS/BV-02-C Passkey Code : 123795
+
+2026-12-25 22:34:16,558 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++2843 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=033E42F47FFBB6EF798FC58D1174A1D8E0
+                         }
+2026-12-25 22:34:16,560 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2843 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=033E42F47FFBB6EF798FC58D1174A1D8E0
+                         }
+2026-12-25 22:34:16,563 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++2953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0455D2E943603743CAD4F72904FE5D454A
+                         }
+2026-12-25 22:34:16,567 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++3156 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=044FDD571EA90604DDDAA49DA6841FE89D
+                         }
+2026-12-25 22:34:16,570 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3156 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=044FDD571EA90604DDDAA49DA6841FE89D
+                         }
+2026-12-25 22:34:16,573 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3250 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03928B9370FDEC481C6E475E0B85ED9A77
+                         }
+2026-12-25 22:34:16,576 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++3250 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=030000E2E82CCBED81822F04329F223B26
+                         }
+2026-12-25 22:34:16,579 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3265 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=030000E2E82CCBED81822F04329F223B26
+                         }
+2026-12-25 22:34:16,582 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3343 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04E672A628404C88AB6BF7D1A1DA8FB859
+                         }
+2026-12-25 22:34:16,585 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++3547 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0469CCA3702F8CB9E9AB00EDF53AD2165E
+                         }
+2026-12-25 22:34:16,588 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3547 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0469CCA3702F8CB9E9AB00EDF53AD2165E
+                         }
+2026-12-25 22:34:16,591 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3609 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03986CDEE09C4BD5D461C2FEB26D1356E3
+                         }
+2026-12-25 22:34:16,594 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++3609 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03FA698ABFCDB267BD7CF0D4350B52FC4C
+                         }
+2026-12-25 22:34:16,599 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3609 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03FA698ABFCDB267BD7CF0D4350B52FC4C
+                         }
+2026-12-25 22:34:16,602 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3703 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04488F975B4DCD036414CBCFD5178B188C
+                         }
+2026-12-25 22:34:16,605 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++3906 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04CA3B96C6C1AAECE916C2E1B52DC1D216
+                         }
+2026-12-25 22:34:16,608 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++3906 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04CA3B96C6C1AAECE916C2E1B52DC1D216
+                         }
+2026-12-25 22:34:16,611 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4000 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=035522098DF0D16BB6ECFAC708CB297609
+                         }
+2026-12-25 22:34:16,615 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++4000 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03E096FA1F20BEEC4B0113908D9D434CB4
+                         }
+2026-12-25 22:34:16,618 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4015 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03E096FA1F20BEEC4B0113908D9D434CB4
+                         }
+2026-12-25 22:34:16,621 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=048B0BB00C98F2AFD5D0A16945017A4A7E
+                         }
+2026-12-25 22:34:16,624 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++4312 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=047C055E5BB670E0405D7E1AF672959AD2
+                         }
+2026-12-25 22:34:16,627 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4312 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=047C055E5BB670E0405D7E1AF672959AD2
+                         }
+2026-12-25 22:34:16,631 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4406 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03BD03E879F2F6EA6F168953BAC47AED32
+                         }
+2026-12-25 22:34:16,635 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++4406 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03C8B6BFEA20E89B7F6DB1189C77E18040
+                         }
+2026-12-25 22:34:16,638 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4406 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03C8B6BFEA20E89B7F6DB1189C77E18040
+                         }
+2026-12-25 22:34:16,641 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4500 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=042C749D7ACFD8124E6B060FBEEF55B867
+                         }
+2026-12-25 22:34:16,644 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++4703 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=042363C4A69E1583261DDBC946125044FA
+                         }
+2026-12-25 22:34:16,647 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4703 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=042363C4A69E1583261DDBC946125044FA
+                         }
+2026-12-25 22:34:16,650 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=036A7071BE3C91219A65BE410E654248F6
+                         }
+2026-12-25 22:34:16,653 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++4797 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03A94692CA05E485FB590A7D88AF60BBFB
+                         }
+2026-12-25 22:34:16,656 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4812 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03A94692CA05E485FB590A7D88AF60BBFB
+                         }
+2026-12-25 22:34:16,659 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++4906 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04496FF533208D5E4A5948CD3A7D4848F2
+                         }
+2026-12-25 22:34:16,662 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++5109 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04DB2786DBE17949E3DE6CBE3818CE2E0C
+                         }
+2026-12-25 22:34:16,665 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04DB2786DBE17949E3DE6CBE3818CE2E0C
+                         }
+2026-12-25 22:34:16,668 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03AB3307F5C671546B9870AB77DEA87512
+                         }
+2026-12-25 22:34:16,671 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++5218 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03293EF0DEE25A8CC26CB8FECB41A9C2F8
+                         }
+2026-12-25 22:34:16,675 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03293EF0DEE25A8CC26CB8FECB41A9C2F8
+                         }
+2026-12-25 22:34:16,678 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5312 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0484BDC963BBEE1A65730C69355B8D90F5
+                         }
+2026-12-25 22:34:16,681 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++5515 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=040E8058B65B5958D09E69311203B3A2CB
+                         }
+2026-12-25 22:34:16,685 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5515 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=040E8058B65B5958D09E69311203B3A2CB
+                         }
+2026-12-25 22:34:16,688 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5609 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03DF7C18E6A02A00C702EFE69B90035B16
+                         }
+2026-12-25 22:34:16,692 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++5609 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03AD6F1EC98514C8034C60F6143CCA5035
+                         }
+2026-12-25 22:34:16,697 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5609 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03AD6F1EC98514C8034C60F6143CCA5035
+                         }
+2026-12-25 22:34:16,700 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5703 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04650A02A31C285042F9686E166EECFD67
+                         }
+2026-12-25 22:34:16,703 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++5906 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04C199106EA11154A288A8330E59433AF3
+                         }
+2026-12-25 22:34:16,706 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++5906 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04C199106EA11154A288A8330E59433AF3
+                         }
+2026-12-25 22:34:16,709 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6000 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03B598A37414C21F5E134811A7FD35ABB3
+                         }
+2026-12-25 22:34:16,713 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++6000 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03809FC036901E582A5A2C32E1C7F33999
+                         }
+2026-12-25 22:34:16,717 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6015 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03809FC036901E582A5A2C32E1C7F33999
+                         }
+2026-12-25 22:34:16,720 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04F54BD7F9F7AD736504A421A89B61F374
+                         }
+2026-12-25 22:34:16,723 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++6312 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=045E51E9CD98130290E8CF352FA06E6908
+                         }
+2026-12-25 22:34:16,727 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6312 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=045E51E9CD98130290E8CF352FA06E6908
+                         }
+2026-12-25 22:34:16,730 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6406 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03589BCE3A2926DD13CF5FC63C6DCC7F60
+                         }
+2026-12-25 22:34:16,733 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++6406 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0376A1A380D5059418BE6C807B1B1D653A
+                         }
+2026-12-25 22:34:16,736 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6406 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0376A1A380D5059418BE6C807B1B1D653A
+                         }
+2026-12-25 22:34:16,740 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6500 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0422590BC7D590EEAE2734A776CEE44EDD
+                         }
+2026-12-25 22:34:16,744 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++6703 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04904D0C2624544CE9D7C34A4302D17258
+                         }
+2026-12-25 22:34:16,747 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6703 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04904D0C2624544CE9D7C34A4302D17258
+                         }
+2026-12-25 22:34:16,750 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03DF2F956269488013C292337583312781
+                         }
+2026-12-25 22:34:16,753 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++6797 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=036106155D73281B5276BDC43353EF978C
+                         }
+2026-12-25 22:34:16,756 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6797 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=036106155D73281B5276BDC43353EF978C
+                         }
+2026-12-25 22:34:16,759 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++6906 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=049CC7CB17544410256DFA11255F217F8E
+                         }
+2026-12-25 22:34:16,762 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7109 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=048AA79733F72323D68AB870CCDCBDE27D
+                         }
+2026-12-25 22:34:16,765 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7109 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=048AA79733F72323D68AB870CCDCBDE27D
+                         }
+2026-12-25 22:34:16,768 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7203 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=037367A5558965DC738ED7ACC429330516
+                         }
+2026-12-25 22:34:16,772 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7203 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03F114F7F1B03C08B1615B22D98544987D
+                         }
+2026-12-25 22:34:16,775 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7218 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03F114F7F1B03C08B1615B22D98544987D
+                         }
+2026-12-25 22:34:16,778 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7297 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04EC364CE3DE48F128A4079CBFEF477E4C
+                         }
+2026-12-25 22:34:16,781 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7500 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=040F569FBDD4F9B972FE412955C2F5E9E8
+                         }
+2026-12-25 22:34:16,784 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7500 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=040F569FBDD4F9B972FE412955C2F5E9E8
+                         }
+2026-12-25 22:34:16,787 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7562 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03068A016542C072453A06BD6B53F444C0
+                         }
+2026-12-25 22:34:16,790 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7562 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03A13EC07B9702F22CFCBC96F04798393A
+                         }
+2026-12-25 22:34:16,793 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7562 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03A13EC07B9702F22CFCBC96F04798393A
+                         }
+2026-12-25 22:34:16,796 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7656 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04FC90EB555280EFD25C4CD3E4BDC0965E
+                         }
+2026-12-25 22:34:16,799 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7859 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04ECC6CC303024354FB7F5015F262F7936
+                         }
+2026-12-25 22:34:16,802 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7859 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04ECC6CC303024354FB7F5015F262F7936
+                         }
+2026-12-25 22:34:16,805 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=032372B4D8B516E115EB5D551471F2BEAD
+                         }
+2026-12-25 22:34:16,808 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++7953 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=034557F7194245943F42D27C2C45387987
+                         }
+2026-12-25 22:34:16,812 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++7953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=034557F7194245943F42D27C2C45387987
+                         }
+2026-12-25 22:34:16,815 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8047 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04B3A0F6B20C6E57B7082606FB562E16F2
+                         }
+2026-12-25 22:34:16,820 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++8265 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04C810AEE52348FAF64FEB48C1D0F095B1
+                         }
+2026-12-25 22:34:16,824 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8265 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04C810AEE52348FAF64FEB48C1D0F095B1
+                         }
+2026-12-25 22:34:16,828 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8359 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=035E9B652F2DCDDA991FABA5C11F7C96F9
+                         }
+2026-12-25 22:34:16,831 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++8359 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03065C22B528A6254B9D206FBAF95762C8
+                         }
+2026-12-25 22:34:16,834 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8359 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03065C22B528A6254B9D206FBAF95762C8
+                         }
+2026-12-25 22:34:16,837 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8453 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=049AE549788721BAEE8C889471AD2E9888
+                         }
+2026-12-25 22:34:16,841 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++8656 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=044C5C3E65FEB9F0A32B14B56F6660AFB3
+                         }
+2026-12-25 22:34:16,844 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8656 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=044C5C3E65FEB9F0A32B14B56F6660AFB3
+                         }
+2026-12-25 22:34:16,847 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8750 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0381016C0CA7F34E2143E7F1E795698FC7
+                         }
+2026-12-25 22:34:16,856 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++8750 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03A29FA08DD516CBF6BDAC8CFC6571C160
+                         }
+2026-12-25 22:34:16,865 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8765 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03A29FA08DD516CBF6BDAC8CFC6571C160
+                         }
+2026-12-25 22:34:16,868 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++8859 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0465995149F6639F272076BEBE430889FF
+                         }
+2026-12-25 22:34:16,871 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9062 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04FE76380B3D689B937FDA75FC830E1805
+                         }
+2026-12-25 22:34:16,874 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9062 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04FE76380B3D689B937FDA75FC830E1805
+                         }
+2026-12-25 22:34:16,877 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9156 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=032C122793C4C06034B0FDF91D7AB8BBC4
+                         }
+2026-12-25 22:34:16,882 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9156 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03DF8F2D7BEF063EBEFC11B70873BE8043
+                         }
+2026-12-25 22:34:16,887 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9156 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03DF8F2D7BEF063EBEFC11B70873BE8043
+                         }
+2026-12-25 22:34:16,890 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9250 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04042C74303FD5E227E8F5541837DB94D2
+                         }
+2026-12-25 22:34:16,893 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9453 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=040EF7262C06C36E1C5B7999EB117A7339
+                         }
+2026-12-25 22:34:16,896 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9468 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=040EF7262C06C36E1C5B7999EB117A7339
+                         }
+2026-12-25 22:34:16,900 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9547 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=03238D8571D66AC236A61B9511FA99A86E
+                         }
+2026-12-25 22:34:16,903 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9547 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0378366F2FFD5554725EAA2941B3EE58A8
+                         }
+2026-12-25 22:34:16,906 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9547 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0378366F2FFD5554725EAA2941B3EE58A8
+                         }
+2026-12-25 22:34:16,909 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9656 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04420B4D336C8027C2E631DEA97F3F65E4
+                         }
+2026-12-25 22:34:16,912 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9859 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04755BEC0DA63792C315A84DC1FC6C8EB5
+                         }
+2026-12-25 22:34:16,915 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9859 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04755BEC0DA63792C315A84DC1FC6C8EB5
+                         }
+2026-12-25 22:34:16,918 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=030F9E49546CCEC1EBA889492BD44B6170
+                         }
+2026-12-25 22:34:16,921 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++9953 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=03B11B26242D9DF81BCCF23156098932B5
+                         }
+2026-12-25 22:34:16,924 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++9953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=03B11B26242D9DF81BCCF23156098932B5
+                         }
+2026-12-25 22:34:16,927 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10047 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=048F9D0432E05B978FEBE7540D58E656ED
+                         }
+2026-12-25 22:34:16,930 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10250 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=04D7C54DF424C99706406D3ECC3375EC1C
+                         }
+2026-12-25 22:34:16,935 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10250 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=04D7C54DF424C99706406D3ECC3375EC1C
+                         }
+2026-12-25 22:34:16,992 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10343 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0326720CC5C9904B2FCDC2B45258A693B1
+                         }
+2026-12-25 22:34:16,997 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10343 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0339240CECE43897D4409AAAA0C61AAF1C
+                         }
+2026-12-25 22:34:17,001 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10359 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0339240CECE43897D4409AAAA0C61AAF1C
+                         }
+2026-12-25 22:34:17,006 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10453 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=04D96D09F2CBA0664523935C967A601213
+                         }
+2026-12-25 22:34:17,010 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10656 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0427BBC8ACCBD0748B6AD0AC257226D326
+                         }
+2026-12-25 22:34:17,015 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10656 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0427BBC8ACCBD0748B6AD0AC257226D326
+                         }
+2026-12-25 22:34:17,019 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10750 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_READ_IND{
+                           peerAddr=0xE0F5D16C4FB2,
+                           peerAddrType=HCI_LE_RANDOM_DEVICE_ADDRESS,
+                           length=17,
+                           data=0DB7A7D544C2341923C1409D88234606C5
+                         }
+2026-12-25 22:34:17,023 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++10750 ms
+ SM/CEN/PIS/BV-02-C Secure connection LTK: E8B186D8C46DE4E7249AD611ED16B617
+
+2026-12-25 22:34:17,026 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10750 ms
+ SM/CEN/PIS/BV-02-C Send Event               L2CAP!L2CAP_LE_FIXED_CH_DATA_SEND_REQ{
+                           handle=12,
+                           length=0x0011,
+                           Data=0D0B301651E7DFC636416C7EB9AD5A5FEA
+                         }
+2026-12-25 22:34:17,029 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10765 ms
+ SM/CEN/PIS/BV-02-C Receive Event            L2CAP?L2CAP_FIXED_CH_DATA_TX_ECHO_IND{
+                           length=17,
+                           data=0D0B301651E7DFC636416C7EB9AD5A5FEA
+                         }
+2026-12-25 22:34:17,032 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10843 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!GET_CONNECTION_HANDLE{
+                           addr=0xE0F5D16C4FB2,
+                           addr_type=0x01,
+                           conn_handle=0x06FB
+                         }
+2026-12-25 22:34:17,036 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++10843 ms
+ SM/CEN/PIS/BV-02-C Final KeySize: 16, Masked LTK: 0xE8B186D8C46DE4E7249AD611ED16B617
+
+2026-12-25 22:34:17,039 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++10906 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_LE_LONG_TERM_KEY_REQUESTED_EVENT{
+                           connectionHandle=0x06FB,
+                           randomNumber=0x0000000000000000,
+                           ediv=0x0000
+                         }
+2026-12-25 22:34:17,042 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++10906 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_LE_LONG_TERM_KEY_REQUESTED_REPLY{
+                           connHandle=0x06FB,
+                           ltk=0x17B616ED11D69A24E7E46DC4D886B1E8
+                         }
+2026-12-25 22:34:17,045 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++11156 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_ENCRYPTION_CHANGE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x06FB,
+                           encryptionEnable=0x01
+                         }
+2026-12-25 22:34:17,048 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE User Action Required 
+
++11156 ms
+ SM/CEN/PIS/BV-02-C MMI_102 (MMI_Style_Ok_Cancel2=0x00011141): Please initiate a disconnection to the PTS.
+
+Description: Verify that the Implementation Under Test(IUT) can initiate a disconnect request to PTS.
+
+2026-12-25 22:34:17,051 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++11953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            ATT?ATT_DISCONNECT_IND{
+                           lcid=0x1205
+                         }
+2026-12-25 22:34:17,054 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++11953 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_DISCONNECTION_COMPLETE_EVENT{
+                           status=HCI_OK,
+                           connectionHandle=0x06FB,
+                           reason=HCI_REMOTE_USER_TERMINATED_CONNECTION
+                         }
+2026-12-25 22:34:17,057 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++11953 ms
+ SM/CEN/PIS/BV-02-C Received HCI disconnection event. Handle = 0x06FB
+
+2026-12-25 22:34:17,060 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Preliminary Verdict 
+
++11953 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:17,062 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++11953 ms
+ SM/CEN/PIS/BV-02-C Connection terminated successfully.
+
+2026-12-25 22:34:17,065 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_PRELIMINARY_VERDICT Pass 
+
++12062 ms
+ SM/CEN/PIS/BV-02-C IUT successfully initiated disconnection.
+
+2026-12-25 22:34:17,068 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_MESSAGE Verdict Description 
+
++12062 ms
+ SM/CEN/PIS/BV-02-C IUT successfully initiated disconnection.
+
+2026-12-25 22:34:17,072 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_SEND_EVENT  
+
++13062 ms
+ SM/CEN/PIS/BV-02-C Send Event               HCI!HCI_RESET
+2026-12-25 22:34:17,074 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++13062 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_RESET_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:17,077 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_RECEIVE_EVENT  
+
++14078 ms
+ SM/CEN/PIS/BV-02-C Receive Event            HCI?HCI_RESET_COMPLETE_EVENT{
+                           status=HCI_OK
+                         }
+2026-12-25 22:34:17,080 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_FINAL_VERDICT Final Verdict 
+
++15625 ms
+ SM/CEN/PIS/BV-02-C PASS
+
+2026-12-25 22:34:17,086 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_FINAL_VERDICT Encrypted Verdict 
+
++15625 ms
+ SM/CEN/PIS/BV-02-C A1#ZWY4MzQ5MDg3MmQwNTIxOGQzMzQ5YjY2ODA5M2MzNjQ5ZDY4NmY0Yjc2MzIzM2VkNTUyNTFhNGU4Mjg1MjI0NA==#FNZjENV/8VY9sJrAIGEdQmoHDA7EDT7Y6XvwQlpxQZ+abaYyhpJrWEdlyuY+cF1l
+
+2026-12-25 22:34:17,090 LT1-callback ClientCallback.log INFO client.py                 263   log                       : PTS_LOGTYPE_END_TEST Test Case Ended 
+
++15625 ms
+ SM/CEN/PIS/BV-02-C SM/CEN/PIS/BV-02-C
+
+2026-12-25 22:34:18,179 LT1-callback root DEBUG client.py                 324   set_result                : ClientCallback, set_result, run_test_case, PASS
+2026-12-25 22:34:18,180 LT1-thread root DEBUG client.py                 1274  _run_test_case            : After run_test_case error_code=0 status='PASS'
+2026-12-25 22:34:18,180 LT1-thread root DEBUG testcase.py               762   post_run                  : post_run SM SM/CEN/PIS/BV-02-C 0
+2026-12-25 22:34:18,180 LT1-thread root DEBUG testcase.py               254   start                     : Starting test function: class=<class 'autopts.ptsprojects.testcase.TestFuncCleanUp'>, func=<bound method ZTestCase._test_case_cleanup of <autopts.ptsprojects.zephyr.ztestcase.ZTestCase object at 0x78b911ecd820>> start_wid=None stop_wid=None post_wid=None skip_call=None call_count=1 args=() kwds={}
+2026-12-25 22:34:18,180 LT1-thread root DEBUG testcase.py               266   start                     : Test function parameters: args=(), kwds={}
+2026-12-25 22:34:18,180 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:34:18,180 LT1-thread root DEBUG iutctl.py                 387   stop                      : <class 'autopts.ptsprojects.iutctl.IutCtl'>.stop
+2026-12-25 22:34:18,180 LT1-thread root DEBUG gap.py                    1063  gap_set_powered_off       : 
+2026-12-25 22:34:18,180 LT1-thread root DEBUG iutctl_common.py          168   send                      : 1 5 0 '0'
+2026-12-25 22:34:18,181 LT1-thread root DEBUG iutctl_common.py          173   send                      : sending frame '010500010000'
+2026-12-25 22:34:18,181 LT1-thread root DEBUG gap.py                    1224  gap_command_rsp_succ      : 
+2026-12-25 22:34:18,181 LT1-thread root DEBUG iutctl_common.py          321   _read                     : 
+2026-12-25 22:34:18,213 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 5 bytes
+2026-12-25 22:34:18,213 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          126   _fill_rx_buf              : Read 4 bytes
+2026-12-25 22:34:18,213 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          151   read                      : Received: hdr: Header(svc_id=0x01, op=0x05, ctrl_index=0x00, data_len=0x04) bytearray(b'\x01\x05\x00\x04\x00')
+2026-12-25 22:34:18,213 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          162   read                      : Received data: {'12 82 00 00'}, bytearray(b'\x12\x82\x00\x00')
+2026-12-25 22:34:18,214 LT1-thread root DEBUG gap.py                    1229  gap_command_rsp_succ      : received Header(svc_id=1, op=5, ctrl_index=0, data_len=4) (b'\x12\x82\x00\x00',)
+2026-12-25 22:34:18,214 LT1-thread root DEBUG gap.py                    592   __gap_current_settings_update : (b'\x12\x82\x00\x00',)
+2026-12-25 22:34:18,214 LT1-thread root DEBUG iutctl_common.py          504   close                     : Waiting for _rx_worker to finish ...
+2026-12-25 22:34:19,214 LT1-thread root DEBUG iutctl_common.py          504   close                     : Waiting for _rx_worker to finish ...
+2026-12-25 22:34:19,214 BTPWorkerThread-1564 (_rx_task) root DEBUG iutctl_common.py          296   _rx_task                  : BTPWorkerThread-1564 (_rx_task) finishing...
+2026-12-25 22:34:19,218 LT1-thread root DEBUG rtt.py                    323   stop                      : <class 'autopts.rtt.BTMON'>.stop
+2026-12-25 22:34:19,218 LT1-thread root DEBUG rtt.py                    197   stop                      : <class 'autopts.rtt.RTT'>.stop
+2026-12-25 22:34:19,234 LT1-thread root DEBUG iutctl.py                 510   select_iut                : Selected IUT controller: 0->iut0
+2026-12-25 22:34:22,234 LT1-thread root DEBUG testcase.py               790   post_run                  : post_run, cleanup running post test case script
+2026-12-25 22:34:22,235 LT1-thread root DEBUG testcase.py               798   post_run                  : post_run, run post test case script
+2026-12-25 22:34:22,264 LT1-thread root DEBUG client.py                 1308  _run_test_case            : Done TestCase _run_test_case SM SM/CEN/PIS/BV-02-C
