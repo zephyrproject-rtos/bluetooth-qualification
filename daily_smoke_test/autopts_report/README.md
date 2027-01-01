@@ -1,8 +1,8 @@
 # AutoPTS report
 
-    Start time: 2026_12_31_01_07_45
+    Start time: 2027_01_01_01_07_36
 
-    End time: 2026_12_31_01_42_37
+    End time: 2027_01_01_01_42_23
 
     PTS version: 8.15.0.3
 
@@ -45,4 +45,4 @@
 
     Repositories:
 
-	zephyr: ccd07d00e1904a5d1fd5e615de986e6d96242723 [v4.5.0-10168-gccd07d00e19]
+	zephyr: 6ca1ee107bf289064886aa2d860a6130a0674969 [v4.5.0-10293-g6ca1ee107bf]
